@@ -1,35 +1,29 @@
 {
-  "generated_at": "2026-11-29T04:51:03.361231+00:00",
+  "generated_at": "2026-11-29T14:50:44.597810+00:00",
   "refresh_hours": 6,
   "query": "\n(\"Kőszeg\" OR \"Koszeg\" OR \"Bozsok\" OR \"Szombathely\" OR \"Pilgersdorf\" OR \"Burgenland\" OR \"Bernstein\")\n(azbeszt OR aszbeszt OR kőzúzalék OR kőbánya OR serpentinit OR Asbest OR Steinbruch OR Schotter OR Greenpeace)\n",
   "mode": "rss_html_search_fallback_gdelt_ai_filtered_with_article_date_extraction",
   "source_counts": {
     "HVG": 17,
     "Kőszeg Önkormányzat": 1,
+    "Telex": 10,
     "444": 10,
     "Kurier Burgenland": 2,
     "Nyugat.hu": 26,
     "Greenpeace Magyarország": 1,
-    "Portfolio": 1,
+    "Portfolio": 2,
     "24.hu": 8,
-    "VAOL": 6
+    "VAOL": 6,
+    "femina.hu": 1
   },
   "source_type_counts": {
-    "media": 68,
+    "media": 80,
     "official": 1,
     "austrian": 2,
     "civil": 1
   },
-  "summary": "Az elmúlt hónapokban folyamatosan napirenden van az azbesztszennyezés ügye Kőszeg, Bozsok, Szombathely, valamint az osztrák burgenlandi térségben, ahol a problémát leginkább a környékről származó kőzúzalék azbeszteltartalma okozza. Az ügy komplexitását jól tükrözi, hogy a helyzetet különböző források – magyar és osztrák hivatalok, önkormányzatok, civil szervezetek, valamint médiaorgánumok – is nyomon követik, eltérő hangsúlyokkal.\n\n**Hivatalos és önkormányzati források** folyamatos tájékoztatást adnak, de kerülik a végleges szakértői vagy egészségügyi következtetések közlését. Kőszeg önkormányzata 2026 tavaszán kiadott lakossági tájékoztatójában is hangsúlyozta, hogy az osztrák bányákból származó kőzúzalék felhasználásáról van szó, és dolgoznak a helyzet rendezésén. Szombathely önkormányzata több pályázatot nyújtott be az azbesztmentesítés finanszírozására, összesen több mint 1,6 milliárd forint értékben, ám ezek közül egyeseket a kormány elutasított a későbbiekben, ami a helyi vezetők szerint a pályázati rendszer hiányosságaira utal.\n\n**A kormányhivatali vizsgálatok** szeptemberben soron kívüli ellenőrzéseket tartottak a Szombathely környéki azbesztügyi munkálatoknál, kisebb szabálytalanságokat állapítva meg. Az azbeszttel való szennyeződés mértékét illetően több mérés szerint több száz- vagy akár ezerszázalékos határérték-túllépésekről is beszámoltak. Fontos azonban megjegyezni, hogy hivatalos hatósági határértékek, illetve egészségügyi következtetések csak a kormányhivatal által publikált adatokra és állásfoglalásokra alapozhatók, ezek jelenleg részlegesek és vizsgálati fázisban vannak.\n\n**Civil szervezetek, így a Greenpeace Magyarország** januártól több alkalommal is követelték a munkálatok azonnali leállítását és szigorúbb kormányzati beavatkozást, valamint lakossági tájékoztatást. A szervezet hangsúlyozza a védelem fontosságát, különösen a kiskorúak és a közösségek egészsége szempontjából, ezért több javaslatot is átadtak Szombathelyen. Ezzel szemben egyes helyi és osztrák érdekeltek újranyitnák a burgenlandi kőbányákat, amelyről az osztrák média (például a Kurier Burgenland) beszámolt, és amelyek esetében a hatóságok lezárták a működést, fenntartva a vitát a szennyezés tényleges mértékéről.\n\n**Magyar médiaorgánumok** – mint a HVG, 444, Portfolio, Nyugat.hu – részletesen beszámoltak a fejleményekről, mérési adatokról, pályázati folyamatokról és a helyi lakosság reakcióiról. Ezek inkább a problémák súlyát és a helyi kormányzati intézkedések nehézségeit hangsúlyozzák, ugyanakkor kerülnek mindenféle túlzó vagy pánikkeltő megfogalmazást.\n\n**Az osztrák média** a Kurier Burgenland példája szerint inkább azt az álláspontot közvetíti, hogy az érintett burgenlandi gyermekintézmények környékén szennyezett kőzúzalékot nem távolítják el a költségek és más megfontolások miatt, miközben a hatóságok a bányák lezárását is elrendelték. Ez egy eltérő megközelítést mutat, amely a határmenti kérdés nemzetközi dimenziójára utal.\n\nÖsszességében a helyzet kezelése a térségben folyamatosan zajlik, kormányzati, önkormányzati, civil és hatósági szinten egyaránt. A rendelkezésre álló adatok és intézkedések alapján a folyamatban lévő vizsgálatokra, a pályázatokra és a lakossági tájékoztat",
+  "summary": "Azbeszt és kőzúzalék körüli helyzet Kőszeg, Bozsok, Szombathely térségében, valamint az érintett Burgenland régióban\n\nAz elmúlt hónapokban több magyar és osztrák média, valamint hivatalos és civil szervezeti forrás is foglalkozott a Kőszeg, Bozsok, Szombathely környékén és a közeli burgenlandi bányákban felmerült azbesztes kőzúzalék ügyével. A probléma összetett, több szempontból és érintett területen is vizsgálatok folynak.\n\nHivatalos források és önkormányzati álláspontok  \nKőszeg önkormányzata több tájékoztatást bocsátott ki az üggyel kapcsolatban, kiemelve az ausztriai bányákból származó kőzúzalék körüli bizonytalanságokat és az azbeszt tartalom ellenőrzésének fontosságát (Kőszeg Önkormányzat, 2026/04). A vasi kormányhivatal soron kívüli vizsgálatokat rendelt el a szombathelyi kárenyhítő munkálatok ellenőrzésére, és fokozott ellenőrzéseket tart az azbesztes utak lefedésének ügyében (HVG, Telex – 2026. szeptember). Ezek a lépések a helyzet rendezését és a további kockázatok visszaszorítását célozzák. Emellett Kőszeg és Szombathely is támogatási forrásokat igyekszik bevonni az azbesztmentesítési munkákhoz. Kőszeg több mint félmilliárd forintos támogatásra pályázik, Szombathely pedig mintegy 1,6 milliárd forintos programot tervez, amelyhez önerőt is vállal az önkormányzat (Nyugat.hu, 2026. október, szeptember). Ugyanakkor november végén arról is érkeztek hírek, hogy Szombathely, Kőszeg és Szentgotthárd azbesztmentesítési pályázata elutasításra került, amely további intézkedéseket tehet szükségessé (Telex, 2026. november).\n\nCivilszervezeti hozzászólások  \nA Greenpeace Magyarország a helyszínen Szombathelyen átadott javaslatokat a helyzet kezelése érdekében, hangsúlyozva, hogy a településeket és a lakosságot nem szabad magukra hagyni ebben az ügyben (Greenpeace Magyarország, 2026. október). A civil szervezet kritikusan áll a problémához, különösen kifogásolva az azbesztes utak jelenlegi lefedési módszereit, amelyeket veszélyesnek tartanak a kiporzás egészségügyi kockázatai miatt (Telex, 2026. szeptember).\n\nMagyar média beszámolói  \nA média több alkalommal is beszámolt arról, hogy Kőszeg és Szombathely térségében a levegőben azbeszttartalom mérhető, és a határérték többszörös túllépése is előfordult. Az egyik cikk 4000%-os határérték-túllépést említ Kőszegen, illetve az érintett utcákban sebességkorlátozást vezettek be, hogy csökkentsék a porfelverődést (HVG, 2026. szeptember, április; Telex, 2026. szeptember). A kérdés nyilvánosságot kapott a helyi közösségek és a döntéshozók körében is, akik visszatérő témaként foglalkoznak a környezetvédelmi, egészségügyi és infrastrukturális következményekkel.\n\nOsztrák források és a burgenlandi helyzet  \nAz osztrák média is figyelemmel kíséri a helyzetet. A Kurier Burgenland cikke szerint Oberwart településen (Burgenland) az azbeszttartalmú kőzúzalék eltakarásával kapcsolatban viták vannak, és a hatóságok úgy vélik, hogy nincs jelentős szennyeződés az osztrák területeken, ahol a bányákat korábban bezárták (Kurier Burgenland, 2026. november). Egyes burgenlandi bányák újranyitását is szorgalmazzák, miközben a helyi és magyar hatóságok egészségügyi vészhelyzetről beszélnek (444.hu, 2026. április). Az",
   "latest_articles": [
-    {
-      "title": "Szombathely polgármestere válaszolt Magyar Péternek, az új azbesztmentesítési kiírásra is pályázni fognak",
-      "source": "24.hu",
-      "source_type": "media",
-      "date": "2026-11-28",
-      "url": "https://24.hu/fn/gazdasag/2026/11/28/szombathely-azbesztmentesites-magyar-peter-nemenyi-andras",
-      "type": "rss"
-    },
     {
       "title": "Azbeszt-káosz: a magára hagyott Szombathely és Magyar Péter összecsapása",
       "source": "VAOL",
@@ -37,6 +31,22 @@
       "date": "2026-11-28",
       "url": "https://www.vaol.hu/helyi-kozelet/2026/11/azbeszt-szombathely-magyar-peter",
       "type": "html"
+    },
+    {
+      "title": "Szombathely polgármestere válaszolt Magyar Péternek, az új azbesztmentesítési kiírásra is pályázni fognak",
+      "source": "24.hu",
+      "source_type": "media",
+      "date": "2026-11-28",
+      "url": "https://24.hu/fn/gazdasag/2026/11/28/szombathely-azbesztmentesites-magyar-peter-nemenyi-andras",
+      "type": "html_targeted"
+    },
+    {
+      "title": "Szombathely polgármestere szerint az azbesztmentesítési alapból épp csak azbesztmentesítésre nem...",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-11-27",
+      "url": "https://telex.hu/belfold/2026/11/27/elutasitottak-szombathely-koszeg-es-szentgotthard-azbesztmentesitesi-palyazatat",
+      "type": "html_targeted"
     },
     {
       "title": "Elutasította a kormány Szombathely azbesztmentesítési pályázatát Zalaegerszeg, Kőszeg és Szentgotthárd is elesett a támogatástól. A polgármesterek szerint rossz volt a kiírás. Czinkóczi Sándor környezetvédelem 2026. november 27. 19:44",
@@ -109,14 +119,6 @@
       "date": "2026-11-19",
       "url": "https://hvg.hu/gazdasag/20261119_azbesztmentesites-kornyezetszennyezes-leburkolas-gazelzarok-oladi-plato-mvm",
       "type": "html_targeted"
-    },
-    {
-      "title": "A csatornafedeleket is leburkolták az azbesztveszély miatt Szombathelyen, rendkívüli ellenőrzést indított az MVM",
-      "source": "HVG",
-      "source_type": "media",
-      "date": "2026-11-18",
-      "url": "https://hvg.hu/gazdasag/20261118_azbesztszennyezes-szombathely-oladi-plato-leburkolt-csatornafedelek-gazvezetek-szerelvenyek-mvm-egaz-degaz-zrt",
-      "type": "html_targeted"
     }
   ],
   "articles": [
@@ -143,6 +145,14 @@
       "date": "2026-04",
       "url": "https://koszeg.hu/hu/aktualis/hirek",
       "type": "manual"
+    },
+    {
+      "title": "A határértéket többszörösen meghaladó azbeszttartalmat mértek a levegőben Kőszegen",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-09-25",
+      "url": "https://telex.hu/belfold/2026/09/25/azbeszt-szennyezes-koszeg-szombathely-meres-oladi-plato",
+      "type": "html_targeted"
     },
     {
       "title": "Azbesztszennyezés: soron kívül vizsgálja a szombathelyi kárenyhítő munkálatokat a kormányhivatal",
@@ -207,6 +217,46 @@
       "date": "2026-10-02",
       "url": "https://www.greenpeace.org/hungary/sajtokozlemeny/14905/a-greenpeace-szombathelyen-adta-at-azbesztugyi-javaslatait-ne-hagyjak-magukra-az-erintett-telepuleseket-es-a-lakossagot",
       "type": "html"
+    },
+    {
+      "title": "Szombathely polgármestere szerint az azbesztmentesítési alapból épp csak azbesztmentesítésre nem...",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-11-27",
+      "url": "https://telex.hu/belfold/2026/11/27/elutasitottak-szombathely-koszeg-es-szentgotthard-azbesztmentesitesi-palyazatat",
+      "type": "html_targeted"
+    },
+    {
+      "title": "Kőszegen újabb helyeken mutattak ki azbesztszennyezést, az osztrák rohonci bánya is érintett lehet",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-05-20",
+      "url": "https://telex.hu/belfold/2026/05/20/azbeszt-szennyezes-koszeg-ausztria-rohonc-banya-vas-megye-kormanyhivatal",
+      "type": "html_targeted"
+    },
+    {
+      "title": "Kőszegre is juthatott az azbeszttel szennyezett kőzúzalékból",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-04-24",
+      "url": "https://telex.hu/belfold/2026/04/24/azbeszt-koszeg-banya-intezkedesek",
+      "type": "html_targeted"
+    },
+    {
+      "title": "Fokozottan ellenőrzi az azbesztes utak lefedését a kormányhivatal Szombathelyen, eddig két...",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-09-21",
+      "url": "https://telex.hu/belfold/2026/09/21/szombathely-azbesztszennyezes-kormanyhivatal-vizsgalat-kisebb-szabalytalansagok",
+      "type": "html_targeted"
+    },
+    {
+      "title": "A Greenpeace szerint veszélyes, ahogyan az azbesztes utakat lefedik Szombathelyen",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-09-16",
+      "url": "https://telex.hu/belfold/2026/09/16/vizsgaljak-hogy-egeszsegre-karos-modon-enyhitik-e-az-azbeszt-kiporzasat-szombathelyen",
+      "type": "html_targeted"
     },
     {
       "title": "Azbeszt: bölcsődék, óvodák, iskolai kollégiumok parkolóiba és játszótér közelébe is jutott a szennyezett kövekből",
@@ -297,6 +347,14 @@
       "type": "search_rss_targeted"
     },
     {
+      "title": "Kövesse élő közvetítésünket az azbeszt-ügyben szervezett szombathelyi lakossági fórumról",
+      "source": "Nyugat.hu",
+      "source_type": "media",
+      "date": "2026-04-20",
+      "url": "https://www.nyugat.hu/cikk/kovesse_elo_kozvetitesunket_az_azbeszt_ugyben",
+      "type": "search_rss_targeted"
+    },
+    {
       "title": "Azbeszt-helyzet: Hamarosan megérkezik a kormány döntése - mondta Szombathely polgármestere a rendkívüli közgyűlésen",
       "source": "Nyugat.hu",
       "source_type": "media",
@@ -318,22 +376,6 @@
       "source_type": "media",
       "date": "2026-06-21",
       "url": "https://www.nyugat.hu/cikk/nagykolked_felelosseg_es_azbeszt_mit_mondott_v",
-      "type": "search_rss_targeted"
-    },
-    {
-      "title": "Kövesse élő közvetítésünket az azbeszt-ügyben szervezett szombathelyi lakossági fórumról",
-      "source": "Nyugat.hu",
-      "source_type": "media",
-      "date": "2026-04-20",
-      "url": "https://www.nyugat.hu/cikk/kovesse_elo_kozvetitesunket_az_azbeszt_ugyben",
-      "type": "search_rss_targeted"
-    },
-    {
-      "title": "Nem csak az oladi plató lehet érintett a szombathelyi azbeszt-ügyben",
-      "source": "Nyugat.hu",
-      "source_type": "media",
-      "date": "2026-04-16",
-      "url": "https://www.nyugat.hu/cikk/nem_csak_az_oladi_plato_lehet_erintett_a_azbeszt",
       "type": "search_rss_targeted"
     },
     {
@@ -398,6 +440,38 @@
       "source_type": "media",
       "date": "2026-04-24",
       "url": "https://24.hu/belfold/2026/04/24/azbesztszennyezes-gyanu-koszeg",
+      "type": "html_targeted"
+    },
+    {
+      "title": "Hússzor annyiba kerülhet elszállítani az azbesztes követ a szombathelyi utakról, mint lefedni",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-10-26",
+      "url": "https://telex.hu/belfold/2026/10/26/azbeszt-szombathely-oladi-plato-artalmatlanitas-onkormanyzat",
+      "type": "html_targeted"
+    },
+    {
+      "title": "Három héten belül végezhetnek az azbesztes utak lefedésével Szombathelyen",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-10-07",
+      "url": "https://telex.hu/belfold/2026/10/07/szombathely-azbeszt-ut-bitumen-aszfalt-lefedes-nemeny-andras-polgarmester",
+      "type": "html_targeted"
+    },
+    {
+      "title": "Szombathely szerint rövid távon az azbesztes út lefedése a legjobb megoldás",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-09-28",
+      "url": "https://telex.hu/belfold/2026/09/28/azbeszt-szombathely-ko-utca-oladi-plato-lefedes-megoldas-onkormanyzat",
+      "type": "html_targeted"
+    },
+    {
+      "title": "A szombathelyi polgármester szerint a lakosok elhordják az azbesztmentesítéshez lerakott követ",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-09-24",
+      "url": "https://telex.hu/belfold/2026/09/24/a-szombathelyi-polgarmester-szerint-a-lakosok-elhordjak-az-azbesztmentesiteshez-lerakott-kovet",
       "type": "html_targeted"
     },
     {
@@ -529,6 +603,14 @@
       "type": "html_targeted"
     },
     {
+      "title": "Szabálytalanságokat találtak a szombathelyi azbesztmentesítésen",
+      "source": "Portfolio",
+      "source_type": "media",
+      "date": "2026-09-22",
+      "url": "https://www.portfolio.hu/ingatlan/20260922/szabalytalansagokat-talaltak-a-szombathelyi-azbesztmentesitesen-864348",
+      "type": "gdelt"
+    },
+    {
       "title": "Azbeszt miatt lezárták két népszerű vasi tó parkolóit, de a horgászoknak azért hagytak egy kiskaput",
       "source": "Nyugat.hu",
       "source_type": "media",
@@ -577,19 +659,19 @@
       "type": "search_rss_targeted"
     },
     {
-      "title": "Nemény András: Az egészségügyi határérték alatt van a levegő azbeszttartalma az Oladi Platón",
-      "source": "Nyugat.hu",
-      "source_type": "media",
-      "date": "2026-07-15",
-      "url": "https://www.nyugat.hu/cikk/nemeny_andras_az_egeszsegugyi_hatarertek_alatt_van",
-      "type": "search_rss_targeted"
-    },
-    {
       "title": "Kísérlet az Abért-tónál - Egy mérnökcsapat új megoldást javasol az azbeszthelyzet megoldására",
       "source": "Nyugat.hu",
       "source_type": "media",
       "date": "2026-09-04",
       "url": "https://www.nyugat.hu/cikk/kiserlet_a_abert_tonal_egy_mernokcsapat_uj_javasol",
+      "type": "search_rss_targeted"
+    },
+    {
+      "title": "Nemény András: Az egészségügyi határérték alatt van a levegő azbeszttartalma az Oladi Platón",
+      "source": "Nyugat.hu",
+      "source_type": "media",
+      "date": "2026-07-15",
+      "url": "https://www.nyugat.hu/cikk/nemeny_andras_az_egeszsegugyi_hatarertek_alatt_van",
       "type": "search_rss_targeted"
     },
     {
@@ -601,12 +683,12 @@
       "type": "search_rss_targeted"
     },
     {
-      "title": "Szombathely polgármestere válaszolt Magyar Péternek, az új azbesztmentesítési kiírásra is pályázni fognak",
-      "source": "24.hu",
+      "title": "Építik a szegélyeket, elkezdődött az azbesztes kőzet lefedése az Oladi Platón",
+      "source": "Nyugat.hu",
       "source_type": "media",
-      "date": "2026-11-28",
-      "url": "https://24.hu/fn/gazdasag/2026/11/28/szombathely-azbesztmentesites-magyar-peter-nemenyi-andras",
-      "type": "rss"
+      "date": "2026-09-10",
+      "url": "https://www.nyugat.hu/cikk/epitik_a_szegelyeket_elkezdodott_az_azbesztes_az",
+      "type": "search_rss_targeted"
     },
     {
       "title": "Azbeszt-káosz: a magára hagyott Szombathely és Magyar Péter összecsapása",
@@ -615,6 +697,14 @@
       "date": "2026-11-28",
       "url": "https://www.vaol.hu/helyi-kozelet/2026/11/azbeszt-szombathely-magyar-peter",
       "type": "html"
+    },
+    {
+      "title": "Szombathely polgármestere válaszolt Magyar Péternek, az új azbesztmentesítési kiírásra is pályázni fognak",
+      "source": "24.hu",
+      "source_type": "media",
+      "date": "2026-11-28",
+      "url": "https://24.hu/fn/gazdasag/2026/11/28/szombathely-azbesztmentesites-magyar-peter-nemenyi-andras",
+      "type": "html_targeted"
     },
     {
       "title": "A jövő héten tárgyalhat a kormány a szombathelyi azbesztszennyezés felszámolásáról szóló javaslatokról",
@@ -663,6 +753,14 @@
       "date": "2026-10-30",
       "url": "https://www.vaol.hu/helyi-kozelet/2026/10/azbeszt-milliardos-vita-szombathely",
       "type": "html_targeted"
+    },
+    {
+      "title": "Durva azbesztszennyezésre derült fény : 4000 százalékkal lépték túl a határértéket",
+      "source": "femina.hu",
+      "source_type": "media",
+      "date": "2026-09-28",
+      "url": "https://femina.hu/terasz/azbesztszennyezes-hatarertek-szombathely",
+      "type": "gdelt"
     },
     {
       "title": "Azbesztveszély Vas megyében: akár 40 település közterületei is szennyezettek lehetnek",
