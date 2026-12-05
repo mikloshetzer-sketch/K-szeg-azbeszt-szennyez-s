@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T14:36:07.024Z",
+  "generated_at": "2026-12-05T23:21:40.644Z",
   "source_class": "primary_official",
   "authority": "Vas Vármegyei Kormányhivatal",
   "source_page": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/azbesztszennyezes-legfontosabb-lakossagi-informaciok",
   "statistics": {
     "total_documents": 33,
     "new_documents": 0,
-    "changed_documents": 6,
+    "changed_documents": 0,
     "download_errors": 0,
     "air_measurement_documents": 11,
     "rock_measurement_documents": 4
@@ -29,9 +29,9 @@
       "size_bytes": 392012,
       "sha256": "5b0fec027630651f6db6fb9ce56d05e50548db3c961d040d86ec06feae6130d4",
       "first_seen": "2026-10-01T11:43:07.156Z",
-      "last_checked": "2026-12-05T14:35:45.742Z",
-      "changed_since_previous": true,
-      "previous_sha256": "235fd66e3227189fa130b4797e0c39965d93602dc2580e2b588161b4e3fd7cd6",
+      "last_checked": "2026-12-05T23:21:16.297Z",
+      "changed_since_previous": false,
+      "previous_sha256": null,
       "download_status": "ok"
     },
     {
@@ -50,9 +50,9 @@
       "size_bytes": 117884,
       "sha256": "19c4a43e9aab023ff039147e3c0109648d7ad944916809690ac27e0701e3a735",
       "first_seen": "2026-09-25T18:46:04.788Z",
-      "last_checked": "2026-12-05T14:35:47.256Z",
-      "changed_since_previous": true,
-      "previous_sha256": "1925477d0e50cdea29bd85f70ce77571b7e6022fa75689f5daa8e5060ba1fb00",
+      "last_checked": "2026-12-05T23:21:17.809Z",
+      "changed_since_previous": false,
+      "previous_sha256": null,
       "download_status": "ok"
     },
     {
@@ -71,9 +71,9 @@
       "size_bytes": 164678,
       "sha256": "d78488274e5fb63c08175c3691286e4987c50877f192342a75de2997039b8cd0",
       "first_seen": "2026-09-25T18:46:06.332Z",
-      "last_checked": "2026-12-05T14:35:48.033Z",
-      "changed_since_previous": true,
-      "previous_sha256": "1334c3b57fb9efc577866be991b79d01e51e6119b527e279ddcbb8985ca55341",
+      "last_checked": "2026-12-05T23:21:18.604Z",
+      "changed_since_previous": false,
+      "previous_sha256": null,
       "download_status": "ok"
     },
     {
@@ -90,9 +90,9 @@
       "size_bytes": 149768,
       "sha256": "c4704a258826a48c7c6a60c9a6e615321fb647552c46ee27b2a7ff0bdfb3661b",
       "first_seen": "2026-09-25T18:46:08.031Z",
-      "last_checked": "2026-12-05T14:35:48.495Z",
-      "changed_since_previous": true,
-      "previous_sha256": "3d6dab80b110dcd95d7105e72e62ece851b25244025fa589579f4f2a1f5e9ea4",
+      "last_checked": "2026-12-05T23:21:19.071Z",
+      "changed_since_previous": false,
+      "previous_sha256": null,
       "download_status": "ok"
     },
     {
@@ -109,7 +109,7 @@
       "size_bytes": 1113731,
       "sha256": "19c6d92a59d9323ff6339ad30fe42d562a2efe0591de8bed9286c030f30b72b0",
       "first_seen": "2026-09-25T18:46:12.402Z",
-      "last_checked": "2026-12-05T14:35:48.913Z",
+      "last_checked": "2026-12-05T23:21:19.761Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -128,7 +128,7 @@
       "size_bytes": 444637,
       "sha256": "2b846b123251f80b1b304d042a1490eb565013ae9aeaed10952c4dd7bbe89d81",
       "first_seen": "2026-09-25T18:46:13.616Z",
-      "last_checked": "2026-12-05T14:35:49.618Z",
+      "last_checked": "2026-12-05T23:21:20.651Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -149,7 +149,7 @@
       "size_bytes": 621322,
       "sha256": "d3c8f3b9fda712a48bec81c63a87024633b2a9045c17aae0e54faffa6cb92a09",
       "first_seen": "2026-09-25T18:46:14.377Z",
-      "last_checked": "2026-12-05T14:35:50.327Z",
+      "last_checked": "2026-12-05T23:21:21.359Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -168,7 +168,7 @@
       "size_bytes": 279883,
       "sha256": "7f0ba431cf208703dccdb7d032bec257ae2fee81b897f798cff2c2a5fbf00f32",
       "first_seen": "2026-09-25T18:46:14.708Z",
-      "last_checked": "2026-12-05T14:35:50.691Z",
+      "last_checked": "2026-12-05T23:21:21.748Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -189,9 +189,9 @@
       "size_bytes": 152638,
       "sha256": "84a796541041a0d8617744a7c4cf2d8a51d9e029d5b4297561c5f59c0d4a9cb2",
       "first_seen": "2026-09-25T18:46:15.542Z",
-      "last_checked": "2026-12-05T14:35:51.248Z",
-      "changed_since_previous": true,
-      "previous_sha256": "e0771e66717a305cc9f10aa818268e8847fa00aaf93e4f2538f051700c85e2e0",
+      "last_checked": "2026-12-05T23:21:22.919Z",
+      "changed_since_previous": false,
+      "previous_sha256": null,
       "download_status": "ok"
     },
     {
@@ -210,7 +210,7 @@
       "size_bytes": 807336,
       "sha256": "dbddbf12069f8fad6f44f58c67d37b82cc3ef8019720b6ee15fb388a758f8a14",
       "first_seen": "2026-09-25T18:46:19.457Z",
-      "last_checked": "2026-12-05T14:35:54.126Z",
+      "last_checked": "2026-12-05T23:21:24.903Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -231,7 +231,7 @@
       "size_bytes": 1215232,
       "sha256": "48fb265c85e3acc6b49906c90939ebe86063d1be6aa93309f10fe2285806d36f",
       "first_seen": "2026-09-25T18:46:22.333Z",
-      "last_checked": "2026-12-05T14:35:55.196Z",
+      "last_checked": "2026-12-05T23:21:26.166Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -252,9 +252,9 @@
       "size_bytes": 148835,
       "sha256": "ca73f7d3cd8b6e20063a1b04567bcc78629af39e5cf607282923b109741f399f",
       "first_seen": "2026-09-25T18:46:26.155Z",
-      "last_checked": "2026-12-05T14:35:56.261Z",
-      "changed_since_previous": true,
-      "previous_sha256": "db05ca06d01000582cea4663a322aad00385ee0123fd222e31703f3304d9c2b3",
+      "last_checked": "2026-12-05T23:21:27.221Z",
+      "changed_since_previous": false,
+      "previous_sha256": null,
       "download_status": "ok"
     },
     {
@@ -273,7 +273,7 @@
       "size_bytes": 22852044,
       "sha256": "5e6e9144f6e41a3720f59ed557eb358bf15e2ce3555758ac90258135bae696ee",
       "first_seen": "2026-09-25T18:46:30.554Z",
-      "last_checked": "2026-12-05T14:35:58.434Z",
+      "last_checked": "2026-12-05T23:21:29.681Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -294,7 +294,7 @@
       "size_bytes": 371407,
       "sha256": "64a233d8d4a2e7ba51abdb0f11d497416e1d84c8ed1f7eeb29de682b2413289b",
       "first_seen": "2026-09-25T18:46:39.047Z",
-      "last_checked": "2026-12-05T14:36:00.848Z",
+      "last_checked": "2026-12-05T23:21:32.402Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -315,7 +315,7 @@
       "size_bytes": 362261,
       "sha256": "5c6ae88a651e10e3372eb4bd040ec965d275981ee79226b5f77924a6315060ec",
       "first_seen": "2026-09-25T18:46:40.305Z",
-      "last_checked": "2026-12-05T14:36:01.741Z",
+      "last_checked": "2026-12-05T23:21:33.276Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -334,7 +334,7 @@
       "size_bytes": 2218878,
       "sha256": "5cb12c4ea77975e978feffddf416ec2f349616fb497f4e89e7e53b38123e96d8",
       "first_seen": "2026-09-25T18:46:40.780Z",
-      "last_checked": "2026-12-05T14:36:01.945Z",
+      "last_checked": "2026-12-05T23:21:33.479Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -356,7 +356,7 @@
       "size_bytes": 356623,
       "sha256": "2cde3a26a67a296455f508d743d0df0db63111d847fd7650ab2dfedb57b3debf",
       "first_seen": "2026-09-25T18:46:43.724Z",
-      "last_checked": "2026-12-05T14:36:02.669Z",
+      "last_checked": "2026-12-05T23:21:34.698Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -377,7 +377,7 @@
       "size_bytes": 351632,
       "sha256": "42cb360d3d6302e6a842975863876bdffff256d3cbd11fa3cf2ac15e1b410d60",
       "first_seen": "2026-09-25T18:46:44.524Z",
-      "last_checked": "2026-12-05T14:36:02.862Z",
+      "last_checked": "2026-12-05T23:21:35.058Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -399,7 +399,7 @@
       "size_bytes": 450427,
       "sha256": "17f3c1b66f473ea216d902625b7dd46344f45ffa2fde2cfa1c4709755c90d4ee",
       "first_seen": "2026-09-25T18:46:45.156Z",
-      "last_checked": "2026-12-05T14:36:03.058Z",
+      "last_checked": "2026-12-05T23:21:35.428Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -420,7 +420,7 @@
       "size_bytes": 377038,
       "sha256": "5bb4d3ceadd479acad89cc6b9f4e2d66b90804094a68574070e09593601b6f80",
       "first_seen": "2026-09-25T18:46:45.673Z",
-      "last_checked": "2026-12-05T14:36:03.427Z",
+      "last_checked": "2026-12-05T23:21:35.788Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -441,7 +441,7 @@
       "size_bytes": 383835,
       "sha256": "d50d7992308a7ffceae6817537293beafbbeee7fc88fa0f7cebbfc64ecada750",
       "first_seen": "2026-09-25T18:46:46.171Z",
-      "last_checked": "2026-12-05T14:36:03.636Z",
+      "last_checked": "2026-12-05T23:21:36.159Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -464,7 +464,7 @@
       "size_bytes": 418569,
       "sha256": "060210d3f4e81daf819169e40e24329376612d654708163ffa50e9688a33c8c6",
       "first_seen": "2026-11-04T13:08:58.945Z",
-      "last_checked": "2026-12-05T14:36:03.840Z",
+      "last_checked": "2026-12-05T23:21:36.514Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -486,7 +486,7 @@
       "size_bytes": 456843,
       "sha256": "08cc4b4c8d9f57ee4ab8c8b03ccfa5acfd5277780c4a898dea0a030a1aae1fbb",
       "first_seen": "2026-09-25T18:46:46.539Z",
-      "last_checked": "2026-12-05T14:36:04.216Z",
+      "last_checked": "2026-12-05T23:21:36.931Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -505,7 +505,7 @@
       "size_bytes": 523337,
       "sha256": "4b70887e5e42b9baf310de890f0b034dfddd703944231c0f43e079edaa5bc753",
       "first_seen": "2026-09-25T18:46:47.066Z",
-      "last_checked": "2026-12-05T14:36:04.576Z",
+      "last_checked": "2026-12-05T23:21:37.292Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -524,7 +524,7 @@
       "size_bytes": 418569,
       "sha256": "060210d3f4e81daf819169e40e24329376612d654708163ffa50e9688a33c8c6",
       "first_seen": "2026-09-25T18:46:07.137Z",
-      "last_checked": "2026-12-05T14:36:04.967Z",
+      "last_checked": "2026-12-05T23:21:37.828Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -545,7 +545,7 @@
       "size_bytes": 409012,
       "sha256": "012056edf3ff0cbf09688808688c039564e706e000eed150e4b813f3d3f44710",
       "first_seen": "2026-09-25T18:46:47.424Z",
-      "last_checked": "2026-12-05T14:36:05.343Z",
+      "last_checked": "2026-12-05T23:21:38.182Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -564,7 +564,7 @@
       "size_bytes": 412040,
       "sha256": "7a371006b4e2d718965309e02cb194cf17d768d9a7ccdfa6b2ab9d5584bba2ff",
       "first_seen": "2026-10-19T21:38:37.562Z",
-      "last_checked": "2026-12-05T14:36:05.546Z",
+      "last_checked": "2026-12-05T23:21:38.544Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -583,7 +583,7 @@
       "size_bytes": 400061,
       "sha256": "1a537ab46e1df388c7500596531b5d0562da052c7eb753836a59d53692dd1803",
       "first_seen": "2026-10-19T21:38:37.748Z",
-      "last_checked": "2026-12-05T14:36:05.742Z",
+      "last_checked": "2026-12-05T23:21:38.747Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -602,7 +602,7 @@
       "size_bytes": 399394,
       "sha256": "98a35b75b43e62c2f2adddad86686074116aefa2dd71e4acfae320d722442a8c",
       "first_seen": "2026-10-19T21:38:37.902Z",
-      "last_checked": "2026-12-05T14:36:06.016Z",
+      "last_checked": "2026-12-05T23:21:39.109Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -621,7 +621,7 @@
       "size_bytes": 398012,
       "sha256": "668d1fa6f0fbb6e68a04e7bb4fa4cb9288af6e247bc61b304e6f428e56eea082",
       "first_seen": "2026-10-21T10:24:12.628Z",
-      "last_checked": "2026-12-05T14:36:06.209Z",
+      "last_checked": "2026-12-05T23:21:39.326Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -640,7 +640,7 @@
       "size_bytes": 401682,
       "sha256": "614bba7078515911f63692a26c46b6d351b34d31995a551abdab08df603e4baa",
       "first_seen": "2026-11-06T13:06:07.358Z",
-      "last_checked": "2026-12-05T14:36:06.421Z",
+      "last_checked": "2026-12-05T23:21:39.685Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -659,7 +659,7 @@
       "size_bytes": 211947,
       "sha256": "dfbfb64b9db02ad3a8901aa00e2107fa64ab0a6d5797456cec1409d39d6839c3",
       "first_seen": "2026-11-06T13:06:07.507Z",
-      "last_checked": "2026-12-05T14:36:06.619Z",
+      "last_checked": "2026-12-05T23:21:40.054Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -678,7 +678,7 @@
       "size_bytes": 207464,
       "sha256": "19463d89821d30403f53d39b5328601f35a98fbb814e7d7f01d2658489630a01",
       "first_seen": "2026-11-24T16:04:03.562Z",
-      "last_checked": "2026-12-05T14:36:06.819Z",
+      "last_checked": "2026-12-05T23:21:40.435Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
