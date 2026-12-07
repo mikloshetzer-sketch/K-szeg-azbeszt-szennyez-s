@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T05:29:56.368170+00:00",
+  "generated_at": "2026-12-07T18:01:02.879646+00:00",
   "mode": "milestones_from_news",
   "events": [
     {
@@ -10,7 +10,7 @@
       "url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/engedely-nelkul-bonthattak-meg-az-azbesztes-utat-eljarast"
     },
     {
-      "date": "2026-10-02",
+      "date": "2026-12-02",
       "title": "Greenpeace vagy más civil forrás is megjelent az ügyben.",
       "source": "Greenpeace Magyarország",
       "type": "civil_action",
@@ -25,14 +25,14 @@
     },
     {
       "date": "Folyamatos",
-      "title": "Jelentős magyar médiafigyelem: legalább 79 releváns magyar médiatalálat szerepel a rendszerben.",
+      "title": "Jelentős magyar médiafigyelem: legalább 78 releváns magyar médiatalálat szerepel a rendszerben.",
       "source": "Magyar médiafigyelés",
       "type": "media_wave",
       "url": ""
     },
     {
       "date": "Folyamatos",
-      "title": "A rendszer jelenleg 2 hivatalos, 1 civil, 1 osztrák/burgenlandi, 79 magyar média és 0 egyéb GDELT-találatot különít el.",
+      "title": "A rendszer jelenleg 2 hivatalos, 1 civil, 2 osztrák/burgenlandi, 78 magyar média és 0 egyéb GDELT-találatot különít el.",
       "source": "Automatikus monitoring",
       "type": "system_summary",
       "url": ""
