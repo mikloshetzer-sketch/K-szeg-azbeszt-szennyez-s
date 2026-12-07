@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:27:03.205Z",
+  "generated_at": "2026-12-07T17:03:29.569Z",
   "method": "balanced_keyword_rule_based_event_scoring_v3",
   "description": "Automatikusan generált Kőszeg–azbeszt ügyindex a data/news.json alapján. A rendszer külön számolja a negatív kockázati és a pozitív intézkedési kulcsszavakat.",
   "scoring_note": "Ez nem klasszikus hangulatelemzés. A negatív pont kockázatot vagy romló fejleményt, a pozitív pont intézkedést, tájékoztatást, monitoringot vagy megoldás felé mutató eseményt jelent.",
@@ -684,6 +684,20 @@
       "url": "https://www.nyugat.hu/cikk/tovabb_dagad_azbesztbotrany_ujabb_felmillio_tonna"
     },
     {
+      "date": "2026-06-18",
+      "title": "Csütörtökön újraindul az azbeszt elleni védő locsolás a szombathelyi Oladi Platón és a déli városrészen",
+      "source": "Nyugat.hu",
+      "source_type": "media",
+      "category": "altalanos_media_megjelenes",
+      "base_score": -1,
+      "source_weight": 1,
+      "confidence": 0.7,
+      "final_score": -0.7,
+      "matched_negative_rules": [],
+      "matched_positive_rules": [],
+      "url": "https://www.nyugat.hu/cikk/csutortokon_ujtoraindul_az_azbeszt_elleni_locsolas"
+    },
+    {
       "date": "2026-06-21",
       "title": "Nagykölked, felelősség és azbeszt: mit mondott V. Németh Zsolt Szombathelyen?",
       "source": "Nyugat.hu",
@@ -757,6 +771,20 @@
     },
     {
       "date": "2026-07-16",
+      "title": "Azbeszt-helyzet: Hamarosan megérkezik a kormány döntése - mondta Szombathely polgármestere a rendkívüli közgyűlésen",
+      "source": "Nyugat.hu",
+      "source_type": "media",
+      "category": "altalanos_media_megjelenes",
+      "base_score": -1,
+      "source_weight": 1,
+      "confidence": 0.7,
+      "final_score": -0.7,
+      "matched_negative_rules": [],
+      "matched_positive_rules": [],
+      "url": "https://www.nyugat.hu/cikk/azbeszt_helyzet_hamarosan_megerkezik_a_kormany_a"
+    },
+    {
+      "date": "2026-07-16",
       "title": "Azbeszt-ügy: A kormány elrendeli a szennyezett zúzottkövek eltávolítását a szombathelyi Oladi Platóról",
       "source": "Nyugat.hu",
       "source_type": "media",
@@ -776,20 +804,6 @@
       ],
       "matched_positive_rules": [],
       "url": "https://www.nyugat.hu/cikk/azbeszt_szombathely_magyar_peter_kormanyinfo"
-    },
-    {
-      "date": "2026-07-16",
-      "title": "Azbeszt-helyzet: Hamarosan megérkezik a kormány döntése - mondta Szombathely polgármestere a rendkívüli közgyűlésen",
-      "source": "Nyugat.hu",
-      "source_type": "media",
-      "category": "altalanos_media_megjelenes",
-      "base_score": -1,
-      "source_weight": 1,
-      "confidence": 0.7,
-      "final_score": -0.7,
-      "matched_negative_rules": [],
-      "matched_positive_rules": [],
-      "url": "https://www.nyugat.hu/cikk/azbeszt_helyzet_hamarosan_megerkezik_a_kormany_a"
     },
     {
       "date": "2026-07-17",
@@ -1127,6 +1141,28 @@
         }
       ],
       "url": "https://telex.hu/belfold/2026/09/28/azbeszt-szombathely-ko-utca-oladi-plato-lefedes-megoldas-onkormanyzat"
+    },
+    {
+      "date": "2026-09-28",
+      "title": "Durva azbesztszennyezésre derült fény : 4000 százalékkal lépték túl a határértéket",
+      "source": "femina.hu",
+      "source_type": "media",
+      "category": "szennyezes_vagy_gyanu",
+      "base_score": -4,
+      "source_weight": 1,
+      "confidence": 0.85,
+      "final_score": -3.4,
+      "matched_negative_rules": [
+        {
+          "category": "szennyezes_vagy_gyanu",
+          "score": -4,
+          "keywords": [
+            "azbesztszennyezes"
+          ]
+        }
+      ],
+      "matched_positive_rules": [],
+      "url": "https://femina.hu/terasz/azbesztszennyezes-hatarertek-szombathely"
     },
     {
       "date": "2026-09-30",
@@ -1749,7 +1785,7 @@
     },
     {
       "date": "2026-12-05",
-      "title": "Magyar Pétert félretájékoztatta a Vidék- és Településfejlesztési Minisztérium Szombathely polgármestere szerint",
+      "title": "Magyar Pétert félretájékoztatta a Vidék- és Településfejlesztési Minisztérium Szombathely...",
       "source": "Telex",
       "source_type": "media",
       "category": "lakossagi_tajekoztatas",
@@ -1793,7 +1829,7 @@
     },
     {
       "date": "2026-12-05",
-      "title": "Szombathely polgármestere szerint Magyar Pétert rosszul informálta a Vidék- és Településfejlesztési Minisztérium Vita alakult ki a kormány és a város között, hogy ki miatt bukott el az azbesztmentesítő pályázat. Czinkóczi Sándor POLITIKA tegnap 15:43",
+      "title": "Szombathely polgármestere szerint Magyar Pétert rosszul informálta a Vidék- és Településfejlesztési Minisztérium Vita alakult ki a kormány és a város között, hogy ki miatt bukott el az azbesztmentesítő pályázat. Czinkóczi Sándor POLITIKA december 5. 15:43",
       "source": "444",
       "source_type": "media",
       "category": "altalanos_media_megjelenes",
@@ -1804,6 +1840,28 @@
       "matched_negative_rules": [],
       "matched_positive_rules": [],
       "url": "https://444.hu/2026/12/05/szombathely-polgarmestere-szerint-magyar-petert-rosszul-informalta-a-videk-es-telepulesfejlesztesi-miniszterium"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Nemény András szerint Magyar Pétert félretájékoztatták a szombathelyi azbesztpályázat kapcsán",
+      "source": "VAOL",
+      "source_type": "media",
+      "category": "lakossagi_tajekoztatas",
+      "base_score": 2,
+      "source_weight": 1,
+      "confidence": 0.85,
+      "final_score": 1.7,
+      "matched_negative_rules": [],
+      "matched_positive_rules": [
+        {
+          "category": "lakossagi_tajekoztatas",
+          "score": 2,
+          "keywords": [
+            "tajekoztatta"
+          ]
+        }
+      ],
+      "url": "https://www.vaol.hu/helyi-kozelet/2026/12/azbeszt-nemeny-andras-magyar-peter-palyazat"
     }
   ]
 }
