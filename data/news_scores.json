@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:03:29.569Z",
+  "generated_at": "2026-12-08T16:45:53.546Z",
   "method": "balanced_keyword_rule_based_event_scoring_v3",
   "description": "Automatikusan generált Kőszeg–azbeszt ügyindex a data/news.json alapján. A rendszer külön számolja a negatív kockázati és a pozitív intézkedési kulcsszavakat.",
   "scoring_note": "Ez nem klasszikus hangulatelemzés. A negatív pont kockázatot vagy romló fejleményt, a pozitív pont intézkedést, tájékoztatást, monitoringot vagy megoldás felé mutató eseményt jelent.",
@@ -684,18 +684,26 @@
       "url": "https://www.nyugat.hu/cikk/tovabb_dagad_azbesztbotrany_ujabb_felmillio_tonna"
     },
     {
-      "date": "2026-06-18",
-      "title": "Csütörtökön újraindul az azbeszt elleni védő locsolás a szombathelyi Oladi Platón és a déli városrészen",
+      "date": "2026-06-11",
+      "title": "Azbeszt-helyzet: miért nem lehet egyelőre felszedni a szennyezett zúzalékot?",
       "source": "Nyugat.hu",
       "source_type": "media",
-      "category": "altalanos_media_megjelenes",
-      "base_score": -1,
+      "category": "szennyezes_vagy_gyanu",
+      "base_score": -4,
       "source_weight": 1,
-      "confidence": 0.7,
-      "final_score": -0.7,
-      "matched_negative_rules": [],
+      "confidence": 0.85,
+      "final_score": -3.4,
+      "matched_negative_rules": [
+        {
+          "category": "szennyezes_vagy_gyanu",
+          "score": -4,
+          "keywords": [
+            "szennyezett"
+          ]
+        }
+      ],
       "matched_positive_rules": [],
-      "url": "https://www.nyugat.hu/cikk/csutortokon_ujtoraindul_az_azbeszt_elleni_locsolas"
+      "url": "https://www.nyugat.hu/cikk/azbeszt_helyzet_miert_nem_lehet_egyelore_felszedni"
     },
     {
       "date": "2026-06-21",
@@ -771,20 +779,6 @@
     },
     {
       "date": "2026-07-16",
-      "title": "Azbeszt-helyzet: Hamarosan megérkezik a kormány döntése - mondta Szombathely polgármestere a rendkívüli közgyűlésen",
-      "source": "Nyugat.hu",
-      "source_type": "media",
-      "category": "altalanos_media_megjelenes",
-      "base_score": -1,
-      "source_weight": 1,
-      "confidence": 0.7,
-      "final_score": -0.7,
-      "matched_negative_rules": [],
-      "matched_positive_rules": [],
-      "url": "https://www.nyugat.hu/cikk/azbeszt_helyzet_hamarosan_megerkezik_a_kormany_a"
-    },
-    {
-      "date": "2026-07-16",
       "title": "Azbeszt-ügy: A kormány elrendeli a szennyezett zúzottkövek eltávolítását a szombathelyi Oladi Platóról",
       "source": "Nyugat.hu",
       "source_type": "media",
@@ -804,6 +798,20 @@
       ],
       "matched_positive_rules": [],
       "url": "https://www.nyugat.hu/cikk/azbeszt_szombathely_magyar_peter_kormanyinfo"
+    },
+    {
+      "date": "2026-07-16",
+      "title": "Azbeszt-helyzet: Hamarosan megérkezik a kormány döntése - mondta Szombathely polgármestere a rendkívüli közgyűlésen",
+      "source": "Nyugat.hu",
+      "source_type": "media",
+      "category": "altalanos_media_megjelenes",
+      "base_score": -1,
+      "source_weight": 1,
+      "confidence": 0.7,
+      "final_score": -0.7,
+      "matched_negative_rules": [],
+      "matched_positive_rules": [],
+      "url": "https://www.nyugat.hu/cikk/azbeszt_helyzet_hamarosan_megerkezik_a_kormany_a"
     },
     {
       "date": "2026-07-17",
@@ -928,20 +936,6 @@
         }
       ],
       "url": "https://www.nyugat.hu/cikk/16_milliard_forint_lesz_a_szombathelyi_azbeszt_a"
-    },
-    {
-      "date": "2026-09-10",
-      "title": "Építik a szegélyeket, elkezdődött az azbesztes kőzet lefedése az Oladi Platón",
-      "source": "Nyugat.hu",
-      "source_type": "media",
-      "category": "altalanos_media_megjelenes",
-      "base_score": -1,
-      "source_weight": 1,
-      "confidence": 0.7,
-      "final_score": -0.7,
-      "matched_negative_rules": [],
-      "matched_positive_rules": [],
-      "url": "https://www.nyugat.hu/cikk/epitik_a_szegelyeket_elkezdodott_az_azbesztes_az"
     },
     {
       "date": "2026-09-16",
@@ -1121,50 +1115,6 @@
       "url": "https://www.portfolio.hu/gazdasag/20260925/tovabb-gyuruzik-az-azbeszt-botrany-7500-szazalekkal-a-hatarertek-felett-mertek-azbesztet-koszegen-865190"
     },
     {
-      "date": "2026-09-28",
-      "title": "Szombathely szerint rövid távon az azbesztes út lefedése a legjobb megoldás",
-      "source": "Telex",
-      "source_type": "media",
-      "category": "karelhartas_megoldas",
-      "base_score": 5,
-      "source_weight": 1,
-      "confidence": 0.85,
-      "final_score": 4.25,
-      "matched_negative_rules": [],
-      "matched_positive_rules": [
-        {
-          "category": "karelhartas_megoldas",
-          "score": 5,
-          "keywords": [
-            "megoldas"
-          ]
-        }
-      ],
-      "url": "https://telex.hu/belfold/2026/09/28/azbeszt-szombathely-ko-utca-oladi-plato-lefedes-megoldas-onkormanyzat"
-    },
-    {
-      "date": "2026-09-28",
-      "title": "Durva azbesztszennyezésre derült fény : 4000 százalékkal lépték túl a határértéket",
-      "source": "femina.hu",
-      "source_type": "media",
-      "category": "szennyezes_vagy_gyanu",
-      "base_score": -4,
-      "source_weight": 1,
-      "confidence": 0.85,
-      "final_score": -3.4,
-      "matched_negative_rules": [
-        {
-          "category": "szennyezes_vagy_gyanu",
-          "score": -4,
-          "keywords": [
-            "azbesztszennyezes"
-          ]
-        }
-      ],
-      "matched_positive_rules": [],
-      "url": "https://femina.hu/terasz/azbesztszennyezes-hatarertek-szombathely"
-    },
-    {
       "date": "2026-09-30",
       "title": "Lépett a hivatal azbesztügyben: ideiglenes intézkedést rendeltek el Szombathelyen, ahol egészségre veszélyes módon burkolják az azbesztes utcákat",
       "source": "HVG",
@@ -1193,28 +1143,6 @@
         }
       ],
       "url": "https://hvg.hu/gazdasag/20260930_azbesztszennyezes-szombathely-oladi-plato-lefedes-kormanyhivatal-szabalysertes"
-    },
-    {
-      "date": "2026-10-02",
-      "title": "A Greenpeace Szombathelyen adta át azbesztügyi javaslatait: ne hagyják magukra az érintett településeket és a lakosságot!",
-      "source": "Greenpeace Magyarország",
-      "source_type": "civil",
-      "category": "lakossagi_tajekoztatas",
-      "base_score": 2,
-      "source_weight": 1.15,
-      "confidence": 0.85,
-      "final_score": 1.95,
-      "matched_negative_rules": [],
-      "matched_positive_rules": [
-        {
-          "category": "lakossagi_tajekoztatas",
-          "score": 2,
-          "keywords": [
-            "kozlemeny"
-          ]
-        }
-      ],
-      "url": "https://www.greenpeace.org/hungary/sajtokozlemeny/14905/a-greenpeace-szombathelyen-adta-at-azbesztugyi-javaslatait-ne-hagyjak-magukra-az-erintett-telepuleseket-es-a-lakossagot"
     },
     {
       "date": "2026-10-07",
@@ -1691,6 +1619,28 @@
     },
     {
       "date": "2026-12-02",
+      "title": "A Greenpeace Szombathelyen adta át azbesztügyi javaslatait: ne hagyják magukra az érintett településeket és a lakosságot!",
+      "source": "Greenpeace Magyarország",
+      "source_type": "civil",
+      "category": "lakossagi_tajekoztatas",
+      "base_score": 2,
+      "source_weight": 1.15,
+      "confidence": 0.85,
+      "final_score": 1.95,
+      "matched_negative_rules": [],
+      "matched_positive_rules": [
+        {
+          "category": "lakossagi_tajekoztatas",
+          "score": 2,
+          "keywords": [
+            "kozlemeny"
+          ]
+        }
+      ],
+      "url": "https://www.greenpeace.org/hungary/sajtokozlemeny/14905/a-greenpeace-szombathelyen-adta-at-azbesztugyi-javaslatait-ne-hagyjak-magukra-az-erintett-telepuleseket-es-a-lakossagot"
+    },
+    {
+      "date": "2026-12-02",
       "title": "Kibontották a szombathelyi azbesztes utcákban a lebetonozott gázelzárókat, de a város nem járult ehhez hozzá",
       "source": "HVG",
       "source_type": "media",
@@ -1829,7 +1779,7 @@
     },
     {
       "date": "2026-12-05",
-      "title": "Szombathely polgármestere szerint Magyar Pétert rosszul informálta a Vidék- és Településfejlesztési Minisztérium Vita alakult ki a kormány és a város között, hogy ki miatt bukott el az azbesztmentesítő pályázat. Czinkóczi Sándor POLITIKA december 5. 15:43",
+      "title": "Szombathely polgármestere szerint Magyar Pétert rosszul informálta a Vidék- és Településfejlesztési Minisztérium Vita alakult ki a kormány és a város között, hogy ki miatt bukott el az azbesztmentesítő pályázat. Czinkóczi Sándor POLITIKA 2026. december 5. 15:43",
       "source": "444",
       "source_type": "media",
       "category": "altalanos_media_megjelenes",
@@ -1842,26 +1792,40 @@
       "url": "https://444.hu/2026/12/05/szombathely-polgarmestere-szerint-magyar-petert-rosszul-informalta-a-videk-es-telepulesfejlesztesi-miniszterium"
     },
     {
-      "date": "2026-12-06",
-      "title": "Nemény András szerint Magyar Pétert félretájékoztatták a szombathelyi azbesztpályázat kapcsán",
-      "source": "VAOL",
+      "date": "2026-12-07",
+      "title": "„Kisfiam, menj ki a ház mögé csúszdázni, csak előtte vedd fel a maszkodat!” – ilyen az, amikor hónapokra a szomszédodba költözik az azbeszt",
+      "source": "Telex",
       "source_type": "media",
-      "category": "lakossagi_tajekoztatas",
-      "base_score": 2,
+      "category": "szennyezes_vagy_gyanu",
+      "base_score": -4,
       "source_weight": 1,
       "confidence": 0.85,
-      "final_score": 1.7,
-      "matched_negative_rules": [],
-      "matched_positive_rules": [
+      "final_score": -3.4,
+      "matched_negative_rules": [
         {
-          "category": "lakossagi_tajekoztatas",
-          "score": 2,
+          "category": "szennyezes_vagy_gyanu",
+          "score": -4,
           "keywords": [
-            "tajekoztatta"
+            "azbesztszennyezes"
           ]
         }
       ],
-      "url": "https://www.vaol.hu/helyi-kozelet/2026/12/azbeszt-nemeny-andras-magyar-peter-palyazat"
+      "matched_positive_rules": [],
+      "url": "https://telex.hu/belfold/2026/12/07/azbesztszennyezes-oladi-plato-szombathely"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "18:54 Termékvisszahívás: azbesztet tartalmaz a karácsonyi manó",
+      "source": "24.hu",
+      "source_type": "media",
+      "category": "altalanos_media_megjelenes",
+      "base_score": -1,
+      "source_weight": 1,
+      "confidence": 0.7,
+      "final_score": -0.7,
+      "matched_negative_rules": [],
+      "matched_positive_rules": [],
+      "url": "https://24.hu/belfold/2026/12/07/termekvisszahivas-azbesztet-tartalmaz-a-karacsonyi-mano"
     }
   ]
 }
