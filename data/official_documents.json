@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-12T20:56:25.238Z",
+  "generated_at": "2026-12-13T20:09:46.773Z",
   "source_class": "primary_official",
   "authority": "Vas Vármegyei Kormányhivatal",
   "source_page": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/azbesztszennyezes-legfontosabb-lakossagi-informaciok",
   "statistics": {
     "total_documents": 33,
     "new_documents": 0,
-    "changed_documents": 0,
+    "changed_documents": 6,
     "download_errors": 0,
     "air_measurement_documents": 11,
     "rock_measurement_documents": 4
@@ -26,12 +26,12 @@
       "source_page": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/azbesztszennyezes-legfontosabb-lakossagi-informaciok",
       "final_url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas",
       "content_type": "text/html; charset=UTF-8",
-      "size_bytes": 539841,
-      "sha256": "8fdae19de3984266d572ca99c5fd89bb552ebd1c05d017b99de9db50a977c44e",
+      "size_bytes": 539116,
+      "sha256": "d5293114ba56dd3e7b4a962d50bf0c911ad8fbeb761b39ff19981bbd6e827df4",
       "first_seen": "2026-10-01T11:43:07.156Z",
-      "last_checked": "2026-12-12T20:55:56.830Z",
-      "changed_since_previous": false,
-      "previous_sha256": null,
+      "last_checked": "2026-12-13T20:09:18.953Z",
+      "changed_since_previous": true,
+      "previous_sha256": "8fdae19de3984266d572ca99c5fd89bb552ebd1c05d017b99de9db50a977c44e",
       "download_status": "ok"
     },
     {
@@ -47,12 +47,12 @@
       "source_page": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/azbesztszennyezes-legfontosabb-lakossagi-informaciok",
       "final_url": "https://kormanyhivatalok.hu/elerhetosegek",
       "content_type": "text/html; charset=UTF-8",
-      "size_bytes": 117884,
-      "sha256": "a91678ed2ddaa791dbbda7cdd5e43664179462bfd36e9e5a8596a98df5a279b1",
+      "size_bytes": 118002,
+      "sha256": "98580f0b32f7d5d90cd823767434f24d838a10bc29615e475aaf2a0b36ea2610",
       "first_seen": "2026-09-25T18:46:04.788Z",
-      "last_checked": "2026-12-12T20:55:59.539Z",
-      "changed_since_previous": false,
-      "previous_sha256": null,
+      "last_checked": "2026-12-13T20:09:20.880Z",
+      "changed_since_previous": true,
+      "previous_sha256": "a91678ed2ddaa791dbbda7cdd5e43664179462bfd36e9e5a8596a98df5a279b1",
       "download_status": "ok"
     },
     {
@@ -68,12 +68,12 @@
       "source_page": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/azbesztszennyezes-legfontosabb-lakossagi-informaciok",
       "final_url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/szervezet",
       "content_type": "text/html; charset=UTF-8",
-      "size_bytes": 164678,
-      "sha256": "3cb0b150d93e491f431979636812922b47af9758691f947541a4bc7e81e33e70",
+      "size_bytes": 163790,
+      "sha256": "08cd4351880d56759b4b590e0c1b082625c5bc39857f07f2d87db9b01f0c1b41",
       "first_seen": "2026-09-25T18:46:06.332Z",
-      "last_checked": "2026-12-12T20:55:59.996Z",
-      "changed_since_previous": false,
-      "previous_sha256": null,
+      "last_checked": "2026-12-13T20:09:21.581Z",
+      "changed_since_previous": true,
+      "previous_sha256": "3cb0b150d93e491f431979636812922b47af9758691f947541a4bc7e81e33e70",
       "download_status": "ok"
     },
     {
@@ -87,12 +87,12 @@
       "source_page": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/azbesztszennyezes-legfontosabb-lakossagi-informaciok",
       "final_url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/azbesztszennyezes-szombathelyen-az-oladi-platon-hatosagi-es",
       "content_type": "text/html; charset=UTF-8",
-      "size_bytes": 149768,
-      "sha256": "39d4ec021790f85940ad4e5a0d251849f8debc60a23d51dea216a07135a83f56",
+      "size_bytes": 148880,
+      "sha256": "ef70ce4c9ba5a1e3b690f7438e36488180a4e28b6aada81f81c1bf9f479d0009",
       "first_seen": "2026-09-25T18:46:08.031Z",
-      "last_checked": "2026-12-12T20:56:00.693Z",
-      "changed_since_previous": false,
-      "previous_sha256": null,
+      "last_checked": "2026-12-13T20:09:22.050Z",
+      "changed_since_previous": true,
+      "previous_sha256": "39d4ec021790f85940ad4e5a0d251849f8debc60a23d51dea216a07135a83f56",
       "download_status": "ok"
     },
     {
@@ -109,7 +109,7 @@
       "size_bytes": 1113731,
       "sha256": "19c6d92a59d9323ff6339ad30fe42d562a2efe0591de8bed9286c030f30b72b0",
       "first_seen": "2026-09-25T18:46:12.402Z",
-      "last_checked": "2026-12-12T20:56:01.162Z",
+      "last_checked": "2026-12-13T20:09:22.578Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -128,7 +128,7 @@
       "size_bytes": 444637,
       "sha256": "2b846b123251f80b1b304d042a1490eb565013ae9aeaed10952c4dd7bbe89d81",
       "first_seen": "2026-09-25T18:46:13.616Z",
-      "last_checked": "2026-12-12T20:56:01.980Z",
+      "last_checked": "2026-12-13T20:09:23.105Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -149,7 +149,7 @@
       "size_bytes": 621322,
       "sha256": "d3c8f3b9fda712a48bec81c63a87024633b2a9045c17aae0e54faffa6cb92a09",
       "first_seen": "2026-09-25T18:46:14.377Z",
-      "last_checked": "2026-12-12T20:56:02.763Z",
+      "last_checked": "2026-12-13T20:09:23.661Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -168,7 +168,7 @@
       "size_bytes": 279883,
       "sha256": "7f0ba431cf208703dccdb7d032bec257ae2fee81b897f798cff2c2a5fbf00f32",
       "first_seen": "2026-09-25T18:46:14.708Z",
-      "last_checked": "2026-12-12T20:56:03.926Z",
+      "last_checked": "2026-12-13T20:09:23.948Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -186,12 +186,12 @@
       "source_page": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/azbesztszennyezes-legfontosabb-lakossagi-informaciok",
       "final_url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/azbeszthelyzet-szombathelyen-lakossagi-forumot-tartottak",
       "content_type": "text/html; charset=UTF-8",
-      "size_bytes": 152638,
-      "sha256": "fa34f080636442cd6131e8c624264426c7a54585c118e18462336ed7c90218ad",
+      "size_bytes": 151736,
+      "sha256": "2450101ac5adbbf4630e02c85d83071a7201f88f29563c45b40b0fb2bbf9b716",
       "first_seen": "2026-09-25T18:46:15.542Z",
-      "last_checked": "2026-12-12T20:56:05.499Z",
-      "changed_since_previous": false,
-      "previous_sha256": null,
+      "last_checked": "2026-12-13T20:09:24.753Z",
+      "changed_since_previous": true,
+      "previous_sha256": "fa34f080636442cd6131e8c624264426c7a54585c118e18462336ed7c90218ad",
       "download_status": "ok"
     },
     {
@@ -210,7 +210,7 @@
       "size_bytes": 807336,
       "sha256": "dbddbf12069f8fad6f44f58c67d37b82cc3ef8019720b6ee15fb388a758f8a14",
       "first_seen": "2026-09-25T18:46:19.457Z",
-      "last_checked": "2026-12-12T20:56:06.188Z",
+      "last_checked": "2026-12-13T20:09:28.678Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -231,7 +231,7 @@
       "size_bytes": 1215232,
       "sha256": "48fb265c85e3acc6b49906c90939ebe86063d1be6aa93309f10fe2285806d36f",
       "first_seen": "2026-09-25T18:46:22.333Z",
-      "last_checked": "2026-12-12T20:56:07.376Z",
+      "last_checked": "2026-12-13T20:09:29.523Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -249,12 +249,12 @@
       "source_page": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/azbesztszennyezes-legfontosabb-lakossagi-informaciok",
       "final_url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/azbeszt-ugy-egeszsegugyi-lakossagi-forumot-tartott",
       "content_type": "text/html; charset=UTF-8",
-      "size_bytes": 148835,
-      "sha256": "d34fba8dd99115045dcb04ab4e3461e7d17eb77d66dc9560d1aa09e8abbc1924",
+      "size_bytes": 147947,
+      "sha256": "f377315e104db385a7e76b4f406007e49896dd905fc5c45619e79ac1e2aea009",
       "first_seen": "2026-09-25T18:46:26.155Z",
-      "last_checked": "2026-12-12T20:56:08.576Z",
-      "changed_since_previous": false,
-      "previous_sha256": null,
+      "last_checked": "2026-12-13T20:09:30.217Z",
+      "changed_since_previous": true,
+      "previous_sha256": "d34fba8dd99115045dcb04ab4e3461e7d17eb77d66dc9560d1aa09e8abbc1924",
       "download_status": "ok"
     },
     {
@@ -273,7 +273,7 @@
       "size_bytes": 22852044,
       "sha256": "5e6e9144f6e41a3720f59ed557eb358bf15e2ce3555758ac90258135bae696ee",
       "first_seen": "2026-09-25T18:46:30.554Z",
-      "last_checked": "2026-12-12T20:56:09.456Z",
+      "last_checked": "2026-12-13T20:09:33.966Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -294,7 +294,7 @@
       "size_bytes": 371407,
       "sha256": "64a233d8d4a2e7ba51abdb0f11d497416e1d84c8ed1f7eeb29de682b2413289b",
       "first_seen": "2026-09-25T18:46:39.047Z",
-      "last_checked": "2026-12-12T20:56:11.568Z",
+      "last_checked": "2026-12-13T20:09:37.822Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -315,7 +315,7 @@
       "size_bytes": 362261,
       "sha256": "5c6ae88a651e10e3372eb4bd040ec965d275981ee79226b5f77924a6315060ec",
       "first_seen": "2026-09-25T18:46:40.305Z",
-      "last_checked": "2026-12-12T20:56:12.739Z",
+      "last_checked": "2026-12-13T20:09:38.429Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -334,7 +334,7 @@
       "size_bytes": 2218878,
       "sha256": "5cb12c4ea77975e978feffddf416ec2f349616fb497f4e89e7e53b38123e96d8",
       "first_seen": "2026-09-25T18:46:40.780Z",
-      "last_checked": "2026-12-12T20:56:12.987Z",
+      "last_checked": "2026-12-13T20:09:38.735Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -356,7 +356,7 @@
       "size_bytes": 356623,
       "sha256": "2cde3a26a67a296455f508d743d0df0db63111d847fd7650ab2dfedb57b3debf",
       "first_seen": "2026-09-25T18:46:43.724Z",
-      "last_checked": "2026-12-12T20:56:15.714Z",
+      "last_checked": "2026-12-13T20:09:39.485Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -377,7 +377,7 @@
       "size_bytes": 351632,
       "sha256": "42cb360d3d6302e6a842975863876bdffff256d3cbd11fa3cf2ac15e1b410d60",
       "first_seen": "2026-09-25T18:46:44.524Z",
-      "last_checked": "2026-12-12T20:56:16.768Z",
+      "last_checked": "2026-12-13T20:09:39.743Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -399,7 +399,7 @@
       "size_bytes": 450427,
       "sha256": "17f3c1b66f473ea216d902625b7dd46344f45ffa2fde2cfa1c4709755c90d4ee",
       "first_seen": "2026-09-25T18:46:45.156Z",
-      "last_checked": "2026-12-12T20:56:17.741Z",
+      "last_checked": "2026-12-13T20:09:40.007Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -420,7 +420,7 @@
       "size_bytes": 377038,
       "sha256": "5bb4d3ceadd479acad89cc6b9f4e2d66b90804094a68574070e09593601b6f80",
       "first_seen": "2026-09-25T18:46:45.673Z",
-      "last_checked": "2026-12-12T20:56:18.159Z",
+      "last_checked": "2026-12-13T20:09:40.263Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -441,7 +441,7 @@
       "size_bytes": 383835,
       "sha256": "d50d7992308a7ffceae6817537293beafbbeee7fc88fa0f7cebbfc64ecada750",
       "first_seen": "2026-09-25T18:46:46.171Z",
-      "last_checked": "2026-12-12T20:56:18.755Z",
+      "last_checked": "2026-12-13T20:09:40.524Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -464,7 +464,7 @@
       "size_bytes": 418569,
       "sha256": "060210d3f4e81daf819169e40e24329376612d654708163ffa50e9688a33c8c6",
       "first_seen": "2026-11-04T13:08:58.945Z",
-      "last_checked": "2026-12-12T20:56:19.173Z",
+      "last_checked": "2026-12-13T20:09:40.780Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -486,7 +486,7 @@
       "size_bytes": 456843,
       "sha256": "08cc4b4c8d9f57ee4ab8c8b03ccfa5acfd5277780c4a898dea0a030a1aae1fbb",
       "first_seen": "2026-09-25T18:46:46.539Z",
-      "last_checked": "2026-12-12T20:56:19.825Z",
+      "last_checked": "2026-12-13T20:09:41.055Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -505,7 +505,7 @@
       "size_bytes": 523337,
       "sha256": "4b70887e5e42b9baf310de890f0b034dfddd703944231c0f43e079edaa5bc753",
       "first_seen": "2026-09-25T18:46:47.066Z",
-      "last_checked": "2026-12-12T20:56:20.436Z",
+      "last_checked": "2026-12-13T20:09:41.313Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -524,7 +524,7 @@
       "size_bytes": 418569,
       "sha256": "060210d3f4e81daf819169e40e24329376612d654708163ffa50e9688a33c8c6",
       "first_seen": "2026-09-25T18:46:07.137Z",
-      "last_checked": "2026-12-12T20:56:21.243Z",
+      "last_checked": "2026-12-13T20:09:41.572Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -545,7 +545,7 @@
       "size_bytes": 409012,
       "sha256": "012056edf3ff0cbf09688808688c039564e706e000eed150e4b813f3d3f44710",
       "first_seen": "2026-09-25T18:46:47.424Z",
-      "last_checked": "2026-12-12T20:56:21.668Z",
+      "last_checked": "2026-12-13T20:09:41.827Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -564,7 +564,7 @@
       "size_bytes": 412040,
       "sha256": "7a371006b4e2d718965309e02cb194cf17d768d9a7ccdfa6b2ab9d5584bba2ff",
       "first_seen": "2026-10-19T21:38:37.562Z",
-      "last_checked": "2026-12-12T20:56:22.260Z",
+      "last_checked": "2026-12-13T20:09:42.092Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -583,7 +583,7 @@
       "size_bytes": 400061,
       "sha256": "1a537ab46e1df388c7500596531b5d0562da052c7eb753836a59d53692dd1803",
       "first_seen": "2026-10-19T21:38:37.748Z",
-      "last_checked": "2026-12-12T20:56:22.687Z",
+      "last_checked": "2026-12-13T20:09:42.356Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -602,7 +602,7 @@
       "size_bytes": 399394,
       "sha256": "98a35b75b43e62c2f2adddad86686074116aefa2dd71e4acfae320d722442a8c",
       "first_seen": "2026-10-19T21:38:37.902Z",
-      "last_checked": "2026-12-12T20:56:23.278Z",
+      "last_checked": "2026-12-13T20:09:44.880Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -621,7 +621,7 @@
       "size_bytes": 398012,
       "sha256": "668d1fa6f0fbb6e68a04e7bb4fa4cb9288af6e247bc61b304e6f428e56eea082",
       "first_seen": "2026-10-21T10:24:12.628Z",
-      "last_checked": "2026-12-12T20:56:23.705Z",
+      "last_checked": "2026-12-13T20:09:45.630Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -640,7 +640,7 @@
       "size_bytes": 401682,
       "sha256": "614bba7078515911f63692a26c46b6d351b34d31995a551abdab08df603e4baa",
       "first_seen": "2026-11-06T13:06:07.358Z",
-      "last_checked": "2026-12-12T20:56:24.314Z",
+      "last_checked": "2026-12-13T20:09:46.023Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -659,7 +659,7 @@
       "size_bytes": 211947,
       "sha256": "dfbfb64b9db02ad3a8901aa00e2107fa64ab0a6d5797456cec1409d39d6839c3",
       "first_seen": "2026-11-06T13:06:07.507Z",
-      "last_checked": "2026-12-12T20:56:24.750Z",
+      "last_checked": "2026-12-13T20:09:46.297Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
@@ -678,7 +678,7 @@
       "size_bytes": 207464,
       "sha256": "19463d89821d30403f53d39b5328601f35a98fbb814e7d7f01d2658489630a01",
       "first_seen": "2026-11-24T16:04:03.562Z",
-      "last_checked": "2026-12-12T20:56:24.993Z",
+      "last_checked": "2026-12-13T20:09:46.555Z",
       "changed_since_previous": false,
       "previous_sha256": null,
       "download_status": "ok"
