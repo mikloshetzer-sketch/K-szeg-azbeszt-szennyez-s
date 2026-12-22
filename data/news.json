@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:13:34.640748+00:00",
+  "generated_at": "2026-12-22T13:16:43.917701+00:00",
   "refresh_hours": 6,
   "query": "\n(\"Kőszeg\" OR \"Koszeg\" OR \"Bozsok\" OR \"Szombathely\" OR \"Pilgersdorf\" OR \"Burgenland\" OR \"Bernstein\")\n(azbeszt OR aszbeszt OR kőzúzalék OR kőbánya OR serpentinit OR Asbest OR Steinbruch OR Schotter OR Greenpeace)\n",
   "mode": "rss_html_search_fallback_gdelt_ai_filtered_with_article_date_extraction",
@@ -7,17 +7,18 @@
     "HVG": 16,
     "Vas Vármegyei Kormányhivatal": 1,
     "Kőszeg Önkormányzat": 1,
+    "Telex": 8,
     "444": 11,
-    "Nyugat.hu": 26,
+    "Nyugat.hu": 27,
     "Portfolio": 1,
     "24.hu": 8,
     "VAOL": 5
   },
   "source_type_counts": {
-    "media": 67,
+    "media": 76,
     "official": 2
   },
-  "summary": "Az elmúlt időszakban jelentős nyilvánosságot kapott az azbeszttartalmú kőzúzalék miatti környezeti és egészségügyi aggályok ügye Kőszeg és környéke, Szombathely, valamint az osztrák Burgenland térségében, különösen Bozsok és Pilgersdorf vonatkozásában. Az alábbiakban a hivatalos, önkormányzati, civil, magyar média és osztrák források alapján foglaljuk össze a fejleményeket.\n\n**Hivatalos és önkormányzati források**\n\nA Vas Megyei Kormányhivatal több alkalommal tájékoztatott a helyzet alakulásáról. A hivatal eljárást indított az ügyben, miután Szombathely-Oladi platón a kivitelező engedély nélkül bontotta meg az azbesztet tartalmazó útburkolatot, illetve a munkálatok során kisebb szabálytalanságokat is feltártak (Vas Megyei Kormányhivatal, 2026). Az önkormányzatok közül Kőszeg rendszeres tájékoztatást nyújtott az ausztriai bányákból származó kőzúzalék miatt felmerült rizikókról, jelezve a probléma komplexitását és az azbeszttartalom jelenlétét a helyi utcák egy részében (Kőszeg Önkormányzat, 2026).\n\nSzombathely városa 1,6 milliárd forintos forrást tervez lekötni az azbesztmentesítésre, amelynek finanszírozásához a kormánytól is igényel támogatást, bár több pályázatot elutasítottak, amint arról a helyi vezetők is szóltak (Nyugat.hu, 2026). A városvezetés 10 százalékos önerőt vállal az ilyen jellegű pályázatokban, kormányzati keretből különítették el az úgynevezett „azbesztalapot” (Nyugat.hu).\n\n**Magyar médiajelentések**\n\nA magyar sajtóban kiemelt figyelmet kapott a környezeti kockázat mértéke: a HVG és a 444.hu cikkei szerint Kőszegen többszörös, akár 4000–7500 százalékos határérték-túllépéseket mértek az azbesztkoncentrációban, ami Szombathelyen is aggodalmakat szült. Ennek következtében egyes utcákban jelentős forgalmi korlátozásokat vezettek be, például 10 km/h-s sebességkorlátozást (HVG, 2026). Több helyen, így bölcsődék, óvodák és iskolák közelében is kimutatták a szennyezett kőzúzalék jelenlétét, amely különleges figyelmet igényel a helyi közösségek részéről (HVG, 2026).\n\nA Greenpeace és más civil szervezetek a munkálatok azonnali felfüggesztését kezdeményezték, rávilágítva a szennyezés egészségügyi kockázataira, különösen Szombathelyen (HVG, 2026). Ezzel párhuzamosan megjelentek az osztrák bányák újranyitásával kapcsolatos viták is, ahol az érintett burgenlandi kőfejtők ellenérvekkel álltak elő, azt állítva, hogy Ausztriában nincs szennyezés, és a Greenpeace-t bűnbaknak nevezik (444.hu, 2026).\n\n**Osztrák források**\n\nAz osztrák oldalról főként a burgenlandi bányák ügye került a középpontba. A hatóságok bezárták a szóban forgó bányákat, de az újranyitásról szóló viták még zajlanak, a helyi érdekcsoportok eltérően ítélik meg az esetleges szennyezés mértékét és kockázatait (444.hu, 2026). Az osztrák illetékesek hivatalosan eddig nem közöltek laboreredményeket a magyarországi helyzethez hasonló mértékű szennyezéssel.\n\n**Összegzés**\n\nÖsszességében elmondható, hogy a Kőszeg, Bozsok, Szombathely környéki és az osztrák Burgenland térségét érintő azbeszt/kőzúzalék ügy több szinten és érdekcsoport részvételével zajlik.",
+  "summary": "Azbeszt- és kőzúzalékszennyezés a Kőszeg, Bozsok, Szombathely, Pilgersdorf és Burgenland térségében: helyzetkép 2026 végén\n\nAz elmúlt évben több magyarországi és osztrák települést érintően jelent meg azbesztszennyezés ügyében a média és a hatóságok közleményei, amelyek elsősorban Kőszeg, Bozsok, Szombathely térségére, illetve a Burgenland tartományhoz tartozó Pilgersdorf környékére fókuszáltak. Az alábbiakban a különböző források alapján egy áttekintést nyújtunk a helyzet megítéléséről, az intézkedésekről és a vitás kérdésekről.\n\n1. A szennyezés mértéke és érintett területek  \nA magyar média (pl. HVG, Telex, 444) több cikkben is beszámolt arról, hogy Kőszegen és környékén, valamint Szombathelyen azbesztrostokat tartalmazó kőzúzalékot használtak fel útburkolatoknál és közterületeken. A helyiek többek között játszótereken, bölcsődék, óvodák, iskolai kollégiumok parkolóiban találtak szennyezett köveket. A levegőminták alapján a határértéket jóval meghaladó azbesztkoncentrációt mértek, ami aggodalmat keltett a környezet és az egészség szempontjából. Az osztrák Rohonci bányák és a burgenlandi települések érintettsége kapcsán is jelentek meg hírek, de az osztrák hatóságok bezárták az érintett bányákat, és a Greenpeace ottani tevékenységét is tárgyalták a sajtóban.\n\n2. Hatósági intézkedések és önkormányzati lépések  \nA Vas Megyei Kormányhivatal hivatalos közleményei szerint eljárás indult az engedély nélküli bontások miatt Szombathelyen, különösen az Oladi platón, ahol az azbeszttartalmú útburkolatot munkavégzés közben szabálytalanul feltörték. A kormányhivatal tájékoztatása szerint a munkavédelmi szabályok megsértése miatt vizsgálat folyik, és az érintett cégekkel szemben eljárások indultak.  \nKőszeg önkormányzata lakossági tájékoztatást tett közzé az osztrák bányákból származó kőzúzalék ügyében, hangsúlyozva a tájékoztatás fontosságát, és bizonyos helyeken akár 10 km/h-s sebességkorlátozást vezettek be az érintett utcákban az esetleges porfelverődés csökkentése érdekében.\n\n3. Civil szervezetek és érdekellentétek  \nA Greenpeace aktívan részt vett az ügy nyilvánosságra hozatalában, a munkálatok Szombathelyen történő leállítását követelve, tekintettel a környezeti kockázatokra. Az osztrák médiában és a 444.hu tudósítása szerint az érintett burgenlandi bányák újranyitását szorgalmazó, a Greenpeace-t támadó csoportok is megjelentek, amelyek vitatták a szennyezés mértékét és egészségügyi hatását Ausztria területén.\n\n4. Pályázati források és anyagi háttér  \nSzombathely önkormányzata több médiamegjelenésben hangsúlyozta, hogy mintegy 1,6 milliárd forintot kíván fordítani az azbesztmentesítésre, amelyhez a város tíz százalék önerőt vállal. Ugyanakkor november végén a kormány elutasította Szombathely, Kőszeg és Szentgotthárd azbesztmentesítési pályázatát; a polgármesterek a pályázati kiírás bírálatára reagáltak, és további egyeztetéseket kértek.\n\n5. Lakossági visszhang és helyi érzetek  \nA helyi lakosok körében különösen Kőszegen és Szombathelyen továbbra is aggodalom él a levegő és talaj minősége miatt. Több médiaforrás idézett szülői megnyilatkozásokat, amelyekben például maszkhasználatot j",
   "latest_articles": [
     {
       "title": "Kötelező maszkviselést és látogatási korlátozást rendeltek el a szombathelyi kórház több osztályán",
@@ -36,11 +37,43 @@
       "type": "html_targeted"
     },
     {
+      "title": "Tizennyolc utcánk van. Abból tizenhat azbesztes",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-12-13",
+      "url": "https://telex.hu/belfold/2026/12/13/azbeszt-azbesztmentesites-szombathely-koszeg-velem-palyazat-ekfm-burgenland-kofejto-1",
+      "type": "html_targeted"
+    },
+    {
+      "title": "„Kisfiam, menj ki a ház mögé csúszdázni, csak előtte vedd fel a maszkodat!” – ilyen az, amikor...",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-12-07",
+      "url": "https://telex.hu/belfold/2026/12/07/azbesztszennyezes-oladi-plato-szombathely",
+      "type": "html_targeted"
+    },
+    {
       "title": "Termékvisszahívás: azbesztet tartalmaz a karácsonyi manó",
       "source": "24.hu",
       "source_type": "media",
       "date": "2026-12-07",
       "url": "https://24.hu/belfold/2026/12/07/termekvisszahivas-azbesztet-tartalmaz-a-karacsonyi-mano",
+      "type": "html_targeted"
+    },
+    {
+      "title": "Több mint 250 magyar településen van azbesztet tartalmazó zúzalék a burgenlandi kőbányákból",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-12-05",
+      "url": "https://telex.hu/belfold/2026/12/05/azbesztszennyezes-ausztria-burgenland-baka-andras-alexander-van-der-bellen",
+      "type": "html_targeted"
+    },
+    {
+      "title": "Magyar Pétert félretájékoztatta a Vidék- és Településfejlesztési Minisztérium Szombathely...",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-12-05",
+      "url": "https://telex.hu/belfold/2026/12/05/szombathely-nemeny-andras-azbeszt-palyazat-kormany-magyar-peter",
       "type": "html_targeted"
     },
     {
@@ -76,43 +109,11 @@
       "type": "html_targeted"
     },
     {
-      "title": "Elutasította a kormány Szombathely azbesztmentesítési pályázatát Zalaegerszeg, Kőszeg és Szentgotthárd is elesett a támogatástól. A polgármesterek szerint rossz volt a kiírás. Czinkóczi Sándor környezetvédelem 2026. november 27. 19:44",
-      "source": "444",
+      "title": "Szombathely polgármestere szerint az azbesztmentesítési alapból épp csak azbesztmentesítésre nem...",
+      "source": "Telex",
       "source_type": "media",
       "date": "2026-11-27",
-      "url": "https://444.hu/2026/11/27/elutasitotta-a-kormany-szombathely-azbesztmentesitesi-palyazatat",
-      "type": "html_targeted"
-    },
-    {
-      "title": "Szombathely nem kap pénzt az államtól az azbesztmentesítésre az első körben",
-      "source": "Nyugat.hu",
-      "source_type": "media",
-      "date": "2026-11-27",
-      "url": "https://www.nyugat.hu/cikk/szombathely_nem_kap_penzt_az_allamtol_az_az_elso",
-      "type": "search_rss_targeted"
-    },
-    {
-      "title": "Azbeszt-pályázat - Ez a vasi falu már biztosan nyert",
-      "source": "VAOL",
-      "source_type": "media",
-      "date": "2026-11-27",
-      "url": "https://www.vaol.hu/helyi-kozelet/2026/11/azbeszt-palyazat-egy-vasi-falu",
-      "type": "html_targeted"
-    },
-    {
-      "title": "Nemény András: Az azbesztpályázat hárommilliárdos keretéből az idén csak 700 millió forintot osztanak ki",
-      "source": "Nyugat.hu",
-      "source_type": "media",
-      "date": "2026-11-26",
-      "url": "https://www.nyugat.hu/cikk/nemeny_andras_segiteni_jott_szombathelyre_a_elnok",
-      "type": "search_rss_targeted"
-    },
-    {
-      "title": "Vízelzárókat is lebitumeneztek az azbesztes szombathelyi utcákban, a kezelő mégsem aggódik",
-      "source": "HVG",
-      "source_type": "media",
-      "date": "2026-11-20",
-      "url": "https://hvg.hu/gazdasag/20261120_azbesztmentesites-szombathely-oladi-plato-vasiviz-zrt-vizelzarok-bitumenezes",
+      "url": "https://telex.hu/belfold/2026/11/27/elutasitottak-szombathely-koszeg-es-szentgotthard-azbesztmentesitesi-palyazatat",
       "type": "html_targeted"
     }
   ],
@@ -150,6 +151,22 @@
       "type": "manual"
     },
     {
+      "title": "Tizennyolc utcánk van. Abból tizenhat azbesztes",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-12-13",
+      "url": "https://telex.hu/belfold/2026/12/13/azbeszt-azbesztmentesites-szombathely-koszeg-velem-palyazat-ekfm-burgenland-kofejto-1",
+      "type": "html_targeted"
+    },
+    {
+      "title": "A határértéket többszörösen meghaladó azbeszttartalmat mértek a levegőben Kőszegen",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-09-25",
+      "url": "https://telex.hu/belfold/2026/09/25/azbeszt-szennyezes-koszeg-szombathely-meres-oladi-plato",
+      "type": "html_targeted"
+    },
+    {
       "title": "A határérték negyvenszeresét is elérte az azbesztrostok koncentrációja a levegőben Kőszegen A vasi kormányhivatal szeptember közepén publikálta utolsó adatait. Német Szilvi Egészségügy 2026. szeptember 25. 16:55",
       "source": "444",
       "source_type": "media",
@@ -180,6 +197,38 @@
       "date": "2026-09-10",
       "url": "https://www.nyugat.hu/cikk/16_milliard_forint_lesz_a_szombathelyi_azbeszt_a",
       "type": "search_rss_targeted"
+    },
+    {
+      "title": "Szombathely polgármestere szerint az azbesztmentesítési alapból épp csak azbesztmentesítésre nem...",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-11-27",
+      "url": "https://telex.hu/belfold/2026/11/27/elutasitottak-szombathely-koszeg-es-szentgotthard-azbesztmentesitesi-palyazatat",
+      "type": "html_targeted"
+    },
+    {
+      "title": "Kőszegen újabb helyeken mutattak ki azbesztszennyezést, az osztrák rohonci bánya is érintett lehet",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-05-20",
+      "url": "https://telex.hu/belfold/2026/05/20/azbeszt-szennyezes-koszeg-ausztria-rohonc-banya-vas-megye-kormanyhivatal",
+      "type": "html_targeted"
+    },
+    {
+      "title": "Kőszegre is juthatott az azbeszttel szennyezett kőzúzalékból",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-04-24",
+      "url": "https://telex.hu/belfold/2026/04/24/azbeszt-koszeg-banya-intezkedesek",
+      "type": "html_targeted"
+    },
+    {
+      "title": "„Kisfiam, menj ki a ház mögé csúszdázni, csak előtte vedd fel a maszkodat!” – ilyen az, amikor...",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-12-07",
+      "url": "https://telex.hu/belfold/2026/12/07/azbesztszennyezes-oladi-plato-szombathely",
+      "type": "html_targeted"
     },
     {
       "title": "Azbeszt: bölcsődék, óvodák, iskolai kollégiumok parkolóiba és játszótér közelébe is jutott a szennyezett kövekből",
@@ -326,11 +375,11 @@
       "type": "search_rss_targeted"
     },
     {
-      "title": "Nemény András: Az azbesztpályázat hárommilliárdos keretéből az idén csak 700 millió forintot osztanak ki",
+      "title": "Lakossági fórumot tartanak az azbeszthelyzetről a szombathelyi városházán",
       "source": "Nyugat.hu",
       "source_type": "media",
-      "date": "2026-11-26",
-      "url": "https://www.nyugat.hu/cikk/nemeny_andras_segiteni_jott_szombathelyre_a_elnok",
+      "date": "2026-08-26",
+      "url": "https://www.nyugat.hu/cikk/lakossagi_forumot_tartanak_az_azbeszthelyzetrol_a",
       "type": "search_rss_targeted"
     },
     {
@@ -355,6 +404,22 @@
       "source_type": "media",
       "date": "2026-04-24",
       "url": "https://24.hu/belfold/2026/04/24/azbesztszennyezes-gyanu-koszeg",
+      "type": "html_targeted"
+    },
+    {
+      "title": "Több mint 250 magyar településen van azbesztet tartalmazó zúzalék a burgenlandi kőbányákból",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-12-05",
+      "url": "https://telex.hu/belfold/2026/12/05/azbesztszennyezes-ausztria-burgenland-baka-andras-alexander-van-der-bellen",
+      "type": "html_targeted"
+    },
+    {
+      "title": "Magyar Pétert félretájékoztatta a Vidék- és Településfejlesztési Minisztérium Szombathely...",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-12-05",
+      "url": "https://telex.hu/belfold/2026/12/05/szombathely-nemeny-andras-azbeszt-palyazat-kormany-magyar-peter",
       "type": "html_targeted"
     },
     {
@@ -571,6 +636,14 @@
       "source_type": "media",
       "date": "2026-08-27",
       "url": "https://www.nyugat.hu/cikk/eloben_lakossagi_forum_azbeszthelyzetrol",
+      "type": "search_rss_targeted"
+    },
+    {
+      "title": "Nemény András: Maximálisan megértem azokat, akik a kialakult azbesztszennyezés miatt féltik családjuk és önmaguk egészségét",
+      "source": "Nyugat.hu",
+      "source_type": "media",
+      "date": "2026-07-22",
+      "url": "https://www.nyugat.hu/cikk/nemeny_andras_az_olad_platot_erinto_azbeszthelyzet",
       "type": "search_rss_targeted"
     },
     {
