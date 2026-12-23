@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:44:15.109Z",
+  "generated_at": "2026-12-23T12:21:17.165Z",
   "method": "balanced_keyword_rule_based_event_scoring_v3",
   "description": "Automatikusan generált Kőszeg–azbeszt ügyindex a data/news.json alapján. A rendszer külön számolja a negatív kockázati és a pozitív intézkedési kulcsszavakat.",
   "scoring_note": "Ez nem klasszikus hangulatelemzés. A negatív pont kockázatot vagy romló fejleményt, a pozitív pont intézkedést, tájékoztatást, monitoringot vagy megoldás felé mutató eseményt jelent.",
@@ -761,6 +761,28 @@
       "url": "https://24.hu/belfold/2026/07/17/szombathely-azbesztszennyezes-felszamolas-javaslat-kormany"
     },
     {
+      "date": "2026-07-22",
+      "title": "Nemény András: Maximálisan megértem azokat, akik a kialakult azbesztszennyezés miatt féltik családjuk és önmaguk egészségét",
+      "source": "Nyugat.hu",
+      "source_type": "media",
+      "category": "szennyezes_vagy_gyanu",
+      "base_score": -4,
+      "source_weight": 1,
+      "confidence": 0.85,
+      "final_score": -3.4,
+      "matched_negative_rules": [
+        {
+          "category": "szennyezes_vagy_gyanu",
+          "score": -4,
+          "keywords": [
+            "azbesztszennyezes"
+          ]
+        }
+      ],
+      "matched_positive_rules": [],
+      "url": "https://www.nyugat.hu/cikk/nemeny_andras_az_olad_platot_erinto_azbeszthelyzet"
+    },
+    {
       "date": "2026-07-23",
       "title": "Azbeszt-ügy: A Greenpeace nem ért egyet a kormány döntésével",
       "source": "Nyugat.hu",
@@ -773,6 +795,28 @@
       "matched_negative_rules": [],
       "matched_positive_rules": [],
       "url": "https://www.nyugat.hu/cikk/azbeszt_ugy_greenpeace_nem_ert_egyet_kormany"
+    },
+    {
+      "date": "2026-08-26",
+      "title": "Lakossági fórumot tartanak az azbeszthelyzetről a szombathelyi városházán",
+      "source": "Nyugat.hu",
+      "source_type": "media",
+      "category": "lakossagi_tajekoztatas",
+      "base_score": 2,
+      "source_weight": 1,
+      "confidence": 0.85,
+      "final_score": 1.7,
+      "matched_negative_rules": [],
+      "matched_positive_rules": [
+        {
+          "category": "lakossagi_tajekoztatas",
+          "score": 2,
+          "keywords": [
+            "lakossagi forum"
+          ]
+        }
+      ],
+      "url": "https://www.nyugat.hu/cikk/lakossagi_forumot_tartanak_az_azbeszthelyzetrol_a"
     },
     {
       "date": "2026-08-27",
@@ -817,20 +861,6 @@
         }
       ],
       "url": "https://444.hu/2026/08/31/lefedik-a-szombathelyi-azbesztes-utcakat"
-    },
-    {
-      "date": "2026-09-03",
-      "title": "Megjelent a rendelet, Szombathelynek félmilliárd forintjába kerülhet az azbesztes területek újraburkolása",
-      "source": "Nyugat.hu",
-      "source_type": "media",
-      "category": "altalanos_media_megjelenes",
-      "base_score": -1,
-      "source_weight": 1,
-      "confidence": 0.7,
-      "final_score": -0.7,
-      "matched_negative_rules": [],
-      "matched_positive_rules": [],
-      "url": "https://www.nyugat.hu/cikk/megjelent_a_rendelet_szombathelynek_felmilliard_az"
     },
     {
       "date": "2026-09-04",
@@ -1331,20 +1361,6 @@
       "url": "https://www.vaol.hu/helyi-kozelet/2026/11/azbesztmentesites-uj-palyazat-bejelentes"
     },
     {
-      "date": "2026-11-26",
-      "title": "Nemény András: Az azbesztpályázat hárommilliárdos keretéből az idén csak 700 millió forintot osztanak ki",
-      "source": "Nyugat.hu",
-      "source_type": "media",
-      "category": "altalanos_media_megjelenes",
-      "base_score": -1,
-      "source_weight": 1,
-      "confidence": 0.7,
-      "final_score": -0.7,
-      "matched_negative_rules": [],
-      "matched_positive_rules": [],
-      "url": "https://www.nyugat.hu/cikk/nemeny_andras_segiteni_jott_szombathelyre_a_elnok"
-    },
-    {
       "date": "2026-11-27",
       "title": "Elutasította a kormány Szombathely azbesztmentesítési pályázatát Zalaegerszeg, Kőszeg és Szentgotthárd is elesett a támogatástól. A polgármesterek szerint rossz volt a kiírás. Czinkóczi Sándor környezetvédelem 2026. november 27. 19:44",
       "source": "444",
@@ -1533,26 +1549,18 @@
       "url": "https://hvg.hu/gazdasag/20261217_azbesztugy-szombathely-gazelzarok-azbesztmentesites"
     },
     {
-      "date": "2026-12-21",
-      "title": "Kötelező maszkviselést és látogatási korlátozást rendeltek el a szombathelyi kórház több osztályán",
-      "source": "VAOL",
+      "date": "2026-12-22",
+      "title": "Rendkívüli közgyűlés lesz december 30-án az azbesztpályázat miatt Szombathelyen",
+      "source": "Nyugat.hu",
       "source_type": "media",
-      "category": "korlatozas",
-      "base_score": -2,
+      "category": "altalanos_media_megjelenes",
+      "base_score": -1,
       "source_weight": 1,
-      "confidence": 0.85,
-      "final_score": -1.7,
-      "matched_negative_rules": [
-        {
-          "category": "korlatozas",
-          "score": -2,
-          "keywords": [
-            "korlatozas"
-          ]
-        }
-      ],
+      "confidence": 0.7,
+      "final_score": -0.7,
+      "matched_negative_rules": [],
       "matched_positive_rules": [],
-      "url": "https://www.vaol.hu/helyi-kozelet/2026/12/latogatasi-korlatozas-kotelezo-maszkviseles-szombathely"
+      "url": "https://www.nyugat.hu/cikk/rendkivuli_kozgyules_lesz_december_30_an_az_miatt"
     }
   ]
 }
