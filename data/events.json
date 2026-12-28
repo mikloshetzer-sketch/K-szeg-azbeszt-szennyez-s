@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:03:02.078518+00:00",
+  "generated_at": "2026-12-28T15:15:12.121986+00:00",
   "mode": "milestones_from_news",
   "events": [
     {
@@ -10,15 +10,22 @@
       "url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/engedely-nelkul-bonthattak-meg-az-azbesztes-utat-eljarast"
     },
     {
+      "date": "2026-12-28",
+      "title": "Osztrák vagy burgenlandi forrás is kapcsolódik az ügyhöz.",
+      "source": "ORF Burgenland",
+      "type": "austrian_context",
+      "url": "https://burgenland.orf.at/stories/3385219"
+    },
+    {
       "date": "Folyamatos",
-      "title": "Jelentős magyar médiafigyelem: legalább 75 releváns magyar médiatalálat szerepel a rendszerben.",
+      "title": "Jelentős magyar médiafigyelem: legalább 74 releváns magyar médiatalálat szerepel a rendszerben.",
       "source": "Magyar médiafigyelés",
       "type": "media_wave",
       "url": ""
     },
     {
       "date": "Folyamatos",
-      "title": "A rendszer jelenleg 2 hivatalos, 0 civil, 0 osztrák/burgenlandi, 75 magyar média és 0 egyéb GDELT-találatot különít el.",
+      "title": "A rendszer jelenleg 2 hivatalos, 0 civil, 1 osztrák/burgenlandi, 74 magyar média és 0 egyéb GDELT-találatot különít el.",
       "source": "Automatikus monitoring",
       "type": "system_summary",
       "url": ""
