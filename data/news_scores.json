@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:50:00.754Z",
+  "generated_at": "2026-12-28T14:22:56.955Z",
   "method": "balanced_keyword_rule_based_event_scoring_v3",
   "description": "Automatikusan generált Kőszeg–azbeszt ügyindex a data/news.json alapján. A rendszer külön számolja a negatív kockázati és a pozitív intézkedési kulcsszavakat.",
   "scoring_note": "Ez nem klasszikus hangulatelemzés. A negatív pont kockázatot vagy romló fejleményt, a pozitív pont intézkedést, tájékoztatást, monitoringot vagy megoldás felé mutató eseményt jelent.",
@@ -1692,20 +1692,6 @@
       "url": "https://hvg.hu/gazdasag/20261217_azbesztugy-szombathely-gazelzarok-azbesztmentesites"
     },
     {
-      "date": "2026-12-21",
-      "title": "Újra kiírták az azbesztpályázatot, de gyakorlatilag most is elmaradt a társadalmi egyeztetés",
-      "source": "Nyugat.hu",
-      "source_type": "media",
-      "category": "altalanos_media_megjelenes",
-      "base_score": -1,
-      "source_weight": 1,
-      "confidence": 0.7,
-      "final_score": -0.7,
-      "matched_negative_rules": [],
-      "matched_positive_rules": [],
-      "url": "https://www.nyugat.hu/cikk/ujra_kiirtak_az_azbesztpalyazatot_de_most_is_a"
-    },
-    {
       "date": "2026-12-22",
       "title": "Rendkívüli közgyűlés lesz december 30-án az azbesztpályázat miatt Szombathelyen",
       "source": "Nyugat.hu",
@@ -1718,6 +1704,48 @@
       "matched_negative_rules": [],
       "matched_positive_rules": [],
       "url": "https://www.nyugat.hu/cikk/rendkivuli_kozgyules_lesz_december_30_an_az_miatt"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Nézd meg, hogy Nagy Róbert kollégánk mire büszke az ez évi munkáiból",
+      "source": "Nyugat.hu",
+      "source_type": "media",
+      "category": "altalanos_media_megjelenes",
+      "base_score": -1,
+      "source_weight": 1,
+      "confidence": 0.7,
+      "final_score": -0.7,
+      "matched_negative_rules": [],
+      "matched_positive_rules": [],
+      "url": "https://www.nyugat.hu/cikk/nagy_robert_adomanygyujto_elofizetoi_kampany"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Ágh Péter: Az azbeszt, az útfejlesztések és térségünk fejődése is közös ügyeink",
+      "source": "VAOL",
+      "source_type": "media",
+      "category": "altalanos_media_megjelenes",
+      "base_score": -1,
+      "source_weight": 1,
+      "confidence": 0.7,
+      "final_score": -0.7,
+      "matched_negative_rules": [],
+      "matched_positive_rules": [],
+      "url": "https://www.vaol.hu/helyi-kozelet/2026/12/agh-peter-azbeszt-az-utfejlesztesek-eszak-vas"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Magas arzén-, vas-, cink-, mangán-, ólom- és réztartalom: környezeti kockázatok a Sajó vízgyűjtő területén",
+      "source": "24.hu",
+      "source_type": "media",
+      "category": "altalanos_media_megjelenes",
+      "base_score": -1,
+      "source_weight": 1,
+      "confidence": 0.7,
+      "final_score": -0.7,
+      "matched_negative_rules": [],
+      "matched_positive_rules": [],
+      "url": "https://sokszinuvidek.24.hu/viragzo-videkunk/2026/12/27/sajo-szennyezodes-kornyezeti-kockazatok"
     }
   ]
 }
