@@ -1,25 +1,26 @@
 {
-  "generated_at": "2026-12-29T14:20:20.252323+00:00",
+  "generated_at": "2026-12-29T22:58:59.111441+00:00",
   "refresh_hours": 6,
   "query": "\n(\"Kőszeg\" OR \"Koszeg\" OR \"Bozsok\" OR \"Szombathely\" OR \"Pilgersdorf\" OR \"Burgenland\" OR \"Bernstein\")\n(azbeszt OR aszbeszt OR kőzúzalék OR kőbánya OR serpentinit OR Asbest OR Steinbruch OR Schotter OR Greenpeace)\n",
   "mode": "rss_html_search_fallback_gdelt_ai_filtered_with_article_date_extraction",
   "source_counts": {
-    "HVG": 16,
+    "HVG": 17,
+    "Vas Vármegyei Kormányhivatal": 1,
     "Kőszeg Önkormányzat": 1,
-    "Telex": 5,
+    "Telex": 9,
     "444": 11,
     "Nyugat.hu": 25,
     "Portfolio": 1,
-    "24.hu": 8,
+    "24.hu": 9,
     "ORF Burgenland": 1,
     "VAOL": 4
   },
   "source_type_counts": {
-    "media": 70,
-    "official": 1,
+    "media": 76,
+    "official": 2,
     "austrian": 1
   },
-  "summary": "Az elmúlt évben a Kőszeg, Bozsok, Szombathely, valamint az osztrák Pilgersdorf és Burgenland térségében folyamatosan napirenden volt az azbeszt-tartalmú kőzúzalék körüli aggodalom és intézkedések sorozata, melynek kapcsán több magyar és osztrák forrásból is érkeztek információk. Az ügy a lakosság, az önkormányzatok, a kormányhivatalok és a civil szervezetek figyelmét egyaránt lekötötte.\n\n**Hivatalos források (önkormányzatok, kormányhivatalok):**  \nKőszeg önkormányzata 2026 áprilisa óta tájékoztatja a lakosságot az ausztriai bányákból származó, azbeszttartalmú kőzúzalék használatáról, amely több helyi utcában és közterületen is megjelent. A Vas Megyei Kormányhivatal már április-májusban megkezdte az azbeszt szennyezés méréseit és ellenőrzéseit, helyenként a határértéknél jóval magasabb koncentrációkat mutatva ki. A hivatal a szabályozási és felügyeleti munkálatok részeként több kisebb szabálytalanságot is feltárt a szombathelyi járatokban folyó munkálatok során, és eljárást indított engedély nélküli bontások miatt is.\n\n**Civilszervezeti álláspont:**  \nA Greenpeace és más környezetvédelmi szervezetek a központi kormányzati intézkedések gyorsítását, valamint az azbeszttel szennyezett területeken végzett munkálatok leállítását követelik, mert szerintük az egészségügyi kockázat jelentős. Ugyanakkor az osztrák oldalról érkező hangok – például Burgenland és Pilgersdorf térségéből – egy része az államigazgatási szigorítások és bányabezárások mellett az ellenlobbi működéséről és a szennyezés mértékének vitatásáról szólnak.\n\n**Magyar média:**  \nA sajtó az év folyamán több alkalommal beszámolt a térségben mért magas azbeszt-koncentrációkról, főként Kőszeg és Szombathely esetében. Részletes tudósítások jelentek meg arról, hogy a szennyezett kőzúzalék kerülhetett lakóövezetekbe, iskolák, óvodák, játszóterek közelébe, valamint több utcában sebességkorlátozásokat vezettek be a por keltésének mérséklésére. A kormány által létrehozott „azbesztalapból” a Szombathelyi önkormányzat is igyekezett forrásokat elnyerni a problémák megoldására, ám több pályázatot elutasítottak. A helyi vezetők és a civil szervezetek ezért a pályázati rendszer átdolgozását is sürgetik. A 2026 októberében és novemberében megjelent cikkek hangsúlyozzák a folyamatban lévő intézkedések szükségességét, ugyanakkor azt is, hogy a helyzet egyelőre nincs teljesen rendezve.\n\n**Osztrák források:**  \nAz osztrák hivatalos álláspont főként a bányák bezárásáról és a környezeti vizsgálatok folytatásáról szól, miközben a régió egyes szereplői, így a bányatulajdonosok, egyes nyilatkozatok szerint vitatják a szennyezés mértékét és annak hatását, valamint a Greenpeace-t támadják. Burgenlandban a bányabezárások mellett a fenntartható megoldások iránti igény is megfogalmazódott.\n\n**Összegzésként:**  \nAz azbeszt problémája Kőszeg, Bozsok, Szombathely és a Burgenland-hoz tartozó területeken komoly közérzeti és egészségügyi aggodalmakat váltott ki. A helyi önkormányzatok és kormányhivatalok intézkedéseket vezettek be a felderítésre és az érintett területek kezelésére, miközben a civilek és a média a gyorsabb és szigorúbb beavatkozás mellett állnak ki. Az osztrák oldal érintett szereplői között pedig eltérő értelmezések és vélemények is megjelentek",
+  "summary": "Az elmúlt hónapokban a Kőszeg, Bozsok, Szombathely, Pilgersdorf és a Burgenland térségét érintő azbeszt- és kőzúzalék-ügy komoly közéleti és hatósági visszhangot váltott ki mind Magyarországon, mind Ausztriában. Az érintett települések lakosai, önkormányzatai, a kormányhivatalok, civilek, valamint a média is fölvetették az ügy jelentőségét, de a helyzet megítélésében különbségek tapasztalhatók az egyes források között.\n\n**Hivatalos és önkormányzati álláspontok:**\n\nA Vas Megyei Kormányhivatal hivatalos közlései alapján engedély nélküli bontási munkálatok történtek Szombathelyen az Oladi platón, ahol azbeszttartalmú útburkolatot bontottak meg (Vas Megyei Kormányhivatal, 2026. december). Ez eljárásindítást vont maga után. Kőszeg Önkormányzata szintén kiadott tájékoztatót az ügyben, melyben arra hívták fel a figyelmet, hogy az ausztriai bányákból származó kőzúzalék esetében szükséges a további ellenőrzés és óvatosság (Kőszeg Önkormányzat, 2026. április). Magyarországi önkormányzati szinten Szombathely látja el a kőzúzalék- és azbesztmentesítési pályázatok előkészítését; a város 10 százalék önerőt vállal az azbesztmentesítési programban (Nyugat.hu, 2026. október).\n\n**Civil és médiaforrások:**\n\nA magyar média több alkalommal is beszámolt az azbesztszennyezéssel kapcsolatos mérési eredményekről, lakossági aggodalmakról és a munkálatok miatti közlekedési korlátozásokról. Kőszegen például 46 utcában csak 10 km/h-s sebességgel lehet közlekedni az esetleges azbesztkőzúzalék miatt (HVG, 2026. április). Több híradás, így a HVG (2026. szeptember) és a Telex (2026. szeptember) beszámolt arról, hogy a levegőben azbeszt koncentrációját többszörösen meghaladó értékeket mértek, de ezeket az adatokat a hivatalos egészségügyi következtetések nem egyértelműen támasztják alá; ezért nem közölnek laboreredmény-alapú egészségügyi minősítést.\n\nA Greenpeace – állításuk szerint – már a munkálatok leállítását követeli Szombathelyen a környezeti kockázatok miatt (HVG, 2026. szeptember). Ezzel szemben az osztrák bányaüzemekből és az ottani ellenzéki hangokból érkező információk szerint Ausztriában a bányák bezárását követően ellenlobbi lépett fel, amely vitatja a szennyezés jelenlétét, így a helyzet értékelése eltér a magyar oldaltól (444, 2026. április).\n\nA pályázati források elutasítása is vitákat szült: a magyar kormány 2026 novemberében nem támogatta Szombathely, Kőszeg és Szentgotthárd azbesztmentesítési programját. A polgármesterek szerint a pályázati kiírás érthetetlen volt, és ez akadályozza a hatékony beavatkozást (Telex, 2026. november; 444, 2026. november).\n\n**Burgenlandi és osztrák források:**\n\nAz osztrák oldalról érkező információk szerint a burgenlandi kőfejtők bezáratták a bányaüzemeket, és egyes vélemények szerint nem áll fenn szennyezési probléma. Ez eltér a magyar hatóságok által jelzett helyzettől, akik aggódnak az azbeszt térségbeli elterjedése miatt (444, 2026. április).\n\n---\n\n**Röviden:**\n\n- A Kőszeg és környéki azbeszt- és kőzúzalékügyben több helyen kimutattak azbesztszennyezést, mely az utakon korlátozásokhoz vezetett.  \n- Szombathelyen engedély nélküli bontás miatt eljárás indult, és civilek a munkálatok",
   "latest_articles": [
     {
       "title": "Hipp, Asbest, Brände: Die Aufreger 2026",
@@ -28,6 +29,30 @@
       "date": "2026-12-29",
       "url": "https://burgenland.orf.at/stories/3385321",
       "type": "html"
+    },
+    {
+      "title": "Kiemelt beruházás lett a a Kőbánya-Kispest-Lajosmizse-Kecskemét vasútvonal fejlesztése",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-12-29",
+      "url": "https://telex.hu/belfold/2026/12/29/kobanya-kispest-lajosmizse-kecskemet-vasutvonal-vitezy-david-kiemelt-beruhazas",
+      "type": "rss"
+    },
+    {
+      "title": "Kiemelt beruházás lett a Kőbánya-Kispest–Lajosmizse–Kecskemét vasútvonal fejlesztése",
+      "source": "HVG",
+      "source_type": "media",
+      "date": "2026-12-29",
+      "url": "https://hvg.hu/gazdasag/20261229_kobanya-kispest-lajosmizse-kecskemet-vasutvonal-kiemelt-beruhazas",
+      "type": "rss"
+    },
+    {
+      "title": "Kiemelt beruházássá nyilvánítja a kormány a Kőbánya-Kispest-Lajosmizse-Kecskemét vasútvonal fejlesztését",
+      "source": "24.hu",
+      "source_type": "media",
+      "date": "2026-12-29",
+      "url": "https://24.hu/fn/gazdasag/2026/12/29/kormany-kiemelt-beruhazas-kobanya-kispest-kecskemet-vasutvonal",
+      "type": "rss"
     },
     {
       "title": "Nézd meg, hogy Szilágyi József kollégánk mire büszke az ez évi munkáiból",
@@ -70,6 +95,14 @@
       "type": "html_targeted"
     },
     {
+      "title": "„Kisfiam, menj ki a ház mögé csúszdázni, csak előtte vedd fel a maszkodat!” – ilyen az, amikor...",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-12-07",
+      "url": "https://telex.hu/belfold/2026/12/07/azbesztszennyezes-oladi-plato-szombathely",
+      "type": "html_targeted"
+    },
+    {
       "title": "Termékvisszahívás: azbesztet tartalmaz a karácsonyi manó",
       "source": "24.hu",
       "source_type": "media",
@@ -78,43 +111,11 @@
       "type": "html_targeted"
     },
     {
-      "title": "Szombathelyi polgármester: Magyar Pétert félretájékoztatták azbesztügyben",
-      "source": "HVG",
-      "source_type": "media",
-      "date": "2026-12-05",
-      "url": "https://hvg.hu/itthon/20261205_szombathelyi-polgarmester-magyar-petert-felretajekoztattak-azbesztugyben",
-      "type": "html_targeted"
-    },
-    {
-      "title": "Szombathely polgármestere szerint Magyar Pétert rosszul informálta a Vidék- és Településfejlesztési Minisztérium Vita alakult ki a kormány és a város között, hogy ki miatt bukott el az azbesztmentesítő pályázat. Czinkóczi Sándor POLITIKA 2026. december 5. 15:43",
-      "source": "444",
-      "source_type": "media",
-      "date": "2026-12-05",
-      "url": "https://444.hu/2026/12/05/szombathely-polgarmestere-szerint-magyar-petert-rosszul-informalta-a-videk-es-telepulesfejlesztesi-miniszterium",
-      "type": "html_targeted"
-    },
-    {
-      "title": "Eljárást indított a kormányhivatal, miután engedély nélkül bontották ki a lebetonozott gázelzárókat a szombathelyi azbesztes utcákban",
-      "source": "HVG",
-      "source_type": "media",
-      "date": "2026-12-03",
-      "url": "https://hvg.hu/gazdasag/20261203_szombathely-oladi-plato-azbeszt-azbesztszennyezes-felbontott-utburkolat-kormanyhivatal-eljaras",
-      "type": "html_targeted"
-    },
-    {
-      "title": "Kibontották a szombathelyi azbesztes utcákban a lebetonozott gázelzárókat, de a város nem járult ehhez hozzá",
-      "source": "HVG",
-      "source_type": "media",
-      "date": "2026-12-02",
-      "url": "https://hvg.hu/gazdasag/20261202_azbeszt-szombathely-gazelzarol-gazvezetek-mvm-azbesztmentesites",
-      "type": "html_targeted"
-    },
-    {
-      "title": "Szombathely polgármestere szerint az azbesztmentesítési alapból épp csak azbesztmentesítésre nem...",
+      "title": "Több mint 250 magyar településen van azbesztet tartalmazó zúzalék a burgenlandi kőbányákból",
       "source": "Telex",
       "source_type": "media",
-      "date": "2026-11-27",
-      "url": "https://telex.hu/belfold/2026/11/27/elutasitottak-szombathely-koszeg-es-szentgotthard-azbesztmentesitesi-palyazatat",
+      "date": "2026-12-05",
+      "url": "https://telex.hu/belfold/2026/12/05/azbesztszennyezes-ausztria-burgenland-baka-andras-alexander-van-der-bellen",
       "type": "html_targeted"
     }
   ],
@@ -134,6 +135,14 @@
       "date": "2026-04-24",
       "url": "https://hvg.hu/zhvg/20260424_koszeg-azbeszt-tartalom-kozuzalek-bozsok-szombathely",
       "type": "html_targeted"
+    },
+    {
+      "title": "Engedély nélkül bonthatták meg az azbesztes utat, eljárást indít a kormányhivatal 2026. december 03. 13:22 Eljárást indít a Vas Megyei Kormányhivatal munkavédelmi hatósága, miután Szombathely-Oladi platón munkavégzés során a kivitelező engedély nélkül bontotta meg az azbeszt tartalmú útburkolatot. Részletek",
+      "source": "Vas Vármegyei Kormányhivatal",
+      "source_type": "official",
+      "date": "",
+      "url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/engedely-nelkul-bonthattak-meg-az-azbesztes-utat-eljarast",
+      "type": "html"
     },
     {
       "title": "Kőszeg Önkormányzat – Lakossági tájékoztató az ausztriai bányákból származó kőzúzalék ügyében",
@@ -213,6 +222,14 @@
       "source_type": "media",
       "date": "2026-04-24",
       "url": "https://telex.hu/belfold/2026/04/24/azbeszt-koszeg-banya-intezkedesek",
+      "type": "html_targeted"
+    },
+    {
+      "title": "„Kisfiam, menj ki a ház mögé csúszdázni, csak előtte vedd fel a maszkodat!” – ilyen az, amikor...",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-12-07",
+      "url": "https://telex.hu/belfold/2026/12/07/azbesztszennyezes-oladi-plato-szombathely",
       "type": "html_targeted"
     },
     {
@@ -373,6 +390,22 @@
       "source_type": "media",
       "date": "2026-04-24",
       "url": "https://24.hu/belfold/2026/04/24/azbesztszennyezes-gyanu-koszeg",
+      "type": "html_targeted"
+    },
+    {
+      "title": "Több mint 250 magyar településen van azbesztet tartalmazó zúzalék a burgenlandi kőbányákból",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-12-05",
+      "url": "https://telex.hu/belfold/2026/12/05/azbesztszennyezes-ausztria-burgenland-baka-andras-alexander-van-der-bellen",
+      "type": "html_targeted"
+    },
+    {
+      "title": "Magyar Pétert félretájékoztatta a Vidék- és Településfejlesztési Minisztérium Szombathely...",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-12-05",
+      "url": "https://telex.hu/belfold/2026/12/05/szombathely-nemeny-andras-azbeszt-palyazat-kormany-magyar-peter",
       "type": "html_targeted"
     },
     {
@@ -694,6 +727,30 @@
       "date": "2026-11-20",
       "url": "https://www.vaol.hu/helyi-kozelet/2026/11/azbesztmentesites-uj-palyazat-bejelentes",
       "type": "html_targeted"
+    },
+    {
+      "title": "Kiemelt beruházás lett a a Kőbánya-Kispest-Lajosmizse-Kecskemét vasútvonal fejlesztése",
+      "source": "Telex",
+      "source_type": "media",
+      "date": "2026-12-29",
+      "url": "https://telex.hu/belfold/2026/12/29/kobanya-kispest-lajosmizse-kecskemet-vasutvonal-vitezy-david-kiemelt-beruhazas",
+      "type": "rss"
+    },
+    {
+      "title": "Kiemelt beruházás lett a Kőbánya-Kispest–Lajosmizse–Kecskemét vasútvonal fejlesztése",
+      "source": "HVG",
+      "source_type": "media",
+      "date": "2026-12-29",
+      "url": "https://hvg.hu/gazdasag/20261229_kobanya-kispest-lajosmizse-kecskemet-vasutvonal-kiemelt-beruhazas",
+      "type": "rss"
+    },
+    {
+      "title": "Kiemelt beruházássá nyilvánítja a kormány a Kőbánya-Kispest-Lajosmizse-Kecskemét vasútvonal fejlesztését",
+      "source": "24.hu",
+      "source_type": "media",
+      "date": "2026-12-29",
+      "url": "https://24.hu/fn/gazdasag/2026/12/29/kormany-kiemelt-beruhazas-kobanya-kispest-kecskemet-vasutvonal",
+      "type": "rss"
     }
   ]
 }
