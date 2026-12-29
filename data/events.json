@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-29T01:25:07.188259+00:00",
+  "generated_at": "2026-12-29T14:20:20.252329+00:00",
   "mode": "milestones_from_news",
   "events": [
     {
-      "date": "Dátum nélkül",
+      "date": "2026-04",
       "title": "Hivatalos / önkormányzati tájékoztató szerepel a monitoringban.",
-      "source": "Vas Vármegyei Kormányhivatal",
+      "source": "Kőszeg Önkormányzat",
       "type": "official_notice",
-      "url": "https://kormanyhivatalok.hu/kormanyhivatalok/vas/megye/hirek/hir/engedely-nelkul-bonthattak-meg-az-azbesztes-utat-eljarast"
+      "url": "https://koszeg.hu/hu/aktualis/hirek"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "Osztrák vagy burgenlandi forrás is kapcsolódik az ügyhöz.",
       "source": "ORF Burgenland",
       "type": "austrian_context",
-      "url": "https://burgenland.orf.at/stories/3385219"
+      "url": "https://burgenland.orf.at/stories/3385321"
     },
     {
       "date": "Folyamatos",
-      "title": "Jelentős magyar médiafigyelem: legalább 72 releváns magyar médiatalálat szerepel a rendszerben.",
+      "title": "Jelentős magyar médiafigyelem: legalább 70 releváns magyar médiatalálat szerepel a rendszerben.",
       "source": "Magyar médiafigyelés",
       "type": "media_wave",
       "url": ""
     },
     {
       "date": "Folyamatos",
-      "title": "A rendszer jelenleg 2 hivatalos, 0 civil, 1 osztrák/burgenlandi, 72 magyar média és 0 egyéb GDELT-találatot különít el.",
+      "title": "A rendszer jelenleg 1 hivatalos, 0 civil, 1 osztrák/burgenlandi, 70 magyar média és 0 egyéb GDELT-találatot különít el.",
       "source": "Automatikus monitoring",
       "type": "system_summary",
       "url": ""
